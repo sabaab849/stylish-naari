@@ -342,7 +342,7 @@ Saawan (client, 23 Nov 2026): the client's three photos in order (seated full le
 
 ## Homepage hero carousel
 
-**Now (client, 23 Nov 2026):** two slides, the original hero and the Dulhan Edit film.
+**Now (client, 8 Dec 2026):** one slide only, the original hero (no autoplay or pager with a single slide). The Dulhan Edit film is parked in a `<template data-parked-slide>` in `index.html`, like the craft slide; delete the wrapper to bring it back. The film notes below apply once it is restored.
 - "The Art of the Saree" is parked: its markup sits inside `<template data-parked-slide>` in `index.html`, so it is never shown or loaded. Delete the wrapper to bring it back. A Saagar-for-Jamuni swap was started (`_tools/art-hero-swap-bandhani.mjs`) and not finished.
 - The film slide is not on the 6 s clock. It plays once (no loop), its pager line follows the film, and on `ended` the carousel moves on to 01 (`hero-carousel.js`).
 

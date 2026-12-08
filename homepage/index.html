@@ -83,6 +83,8 @@
     <!-- ─── 01c The Dulhan Edit film (client, 23 Nov 2026): the client's film fills the hero (never stretched or graded). Landscape screens get a 16:9 window cut
          from the 4K master that follows the model (_tools/dulhan-landscape.sh); portrait screens get the 9:16 film itself. Original audio kept; plays WITH sound until the visitor presses the sound button (a browser that refuses sound autoplay gets it muted, with the button showing that). Loads only when the slide is first opened; plays only while it is showing.
          Master: model photography/saree videos/saree model vids/homepage - sets/set 01 - dulhan.mp4 (2160×3840 HEVC) ─ -->
+    <!-- Film slide parked (client, 8 Dec 2026: remove the video from the hero). Delete the <template> wrapper to bring it back. -->
+    <template data-parked-slide>
     <section class="film-hero" data-film-hero aria-roledescription="slide" aria-labelledby="film-hero-title">
       <video class="film-hero__video" data-film loop playsinline preload="none" poster="assets/images/dulhan-hero-wide-poster.jpg"
              data-wide="assets/video/dulhan-hero-wide.mp4" data-wide-small="assets/video/dulhan-hero-wide-small.mp4" data-wide-poster="assets/images/dulhan-hero-wide-poster.jpg"
@@ -102,6 +104,7 @@
       </div>
       </div>
     </section>
+    </template>
 
     <div class="hero-pager" data-carousel-pager role="group" aria-label="Choose a slide" hidden></div>
     </div>
