@@ -66,11 +66,10 @@
 .filters, .collection__toolbar, .filters-overlay { display: none; }
 .js .collection__tabs--filtered { margin-bottom: var(--space-lg); }
 
-/* Toolbar: count on the left, sort on the right, a hairline beneath */
+/* Toolbar: count on the left, sort on the right (the sort is a bordered field; no underline: client, 16 Dec 2026) */
 .js .collection__toolbar {
   display: flex; align-items: center; gap: var(--space-md);
   min-height: 56px; margin-bottom: var(--space-xl);
-  border-bottom: 1px solid var(--color-border);
 }
 .filters__status { flex: 1; min-width: 0; font-size: var(--font-size-caption); color: var(--color-text-muted); font-variant-numeric: tabular-nums; }
 .filters__toggle {
@@ -82,12 +81,14 @@
 .filters__sort { display: inline-flex; align-items: center; gap: var(--spacing-2); flex: none; font-size: var(--font-size-nav); color: var(--color-text-muted); }
 .filters__sort select {
   appearance: none; -webkit-appearance: none;
-  min-height: 44px; padding: 0 18px 0 0; border: 0; border-radius: 0; background: transparent;
-  font: inherit; font-family: var(--font-display); font-weight: var(--font-weight-medium); color: var(--color-text);
+  height: 46px; padding: 0 40px 0 16px; border: 1px solid var(--color-border-strong); border-radius: 3px; background-color: transparent;
+  font: inherit; font-family: var(--font-display); font-weight: var(--font-weight-medium); line-height: 1; color: var(--color-text);
   cursor: pointer;
-  background-image: linear-gradient(45deg, transparent 50%, currentColor 50%), linear-gradient(135deg, currentColor 50%, transparent 50%);
-  background-position: calc(100% - 5px) 55%, 100% 55%; background-size: 5px 5px; background-repeat: no-repeat;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 12 12%27 fill=%27none%27 stroke=%27%232B211C%27 stroke-width=%271.4%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27%3E%3Cpath d=%27M2.5 4.5 6 8l3.5-3.5%27/%3E%3C/svg%3E");
+  background-position: right 16px center; background-size: 12px 12px; background-repeat: no-repeat;
 }
+.filters__sort select:hover { border-color: var(--color-ink); }
+.filters__sort select:focus-visible { outline: 1px solid var(--color-ink); outline-offset: 2px; }
 
 /* Sidebar */
 .js .filters { display: flex; flex-direction: column; background: var(--color-bg); }
@@ -159,7 +160,6 @@
     padding-right: var(--space-2xs); /* room for a scrollbar beside the counts */
   }
   .js .filters__head { position: sticky; top: 0; z-index: 1; background: var(--color-bg); }
-  .js .collection__toolbar { border-bottom-color: var(--color-ink); }
   .js .collection__layout .collection__grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--spacing-8) var(--grid-gutter); }
   .js .collection__layout .collection__grid > :nth-child(n) { margin-top: 0; }
   .js .collection__layout .collection__grid:not(.is-arranged) > :nth-child(3n + 2) { margin-top: var(--spacing-8); }

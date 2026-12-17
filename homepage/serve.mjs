@@ -7,6 +7,7 @@
 //   /sarees              every saree (render/collection.mjs)
 //   /edits/<key>         the sarees in one edit
 //   /wishlist            the sarees saved in this browser
+//   /checkout            guest checkout (render/checkout.mjs; the bag is read in the browser)
 //   /faq /shipping /exchanges /privacy /terms /care /contact   help pages (render/info.mjs)
 //   /craft               the Craft page (render/craft.mjs)
 //   everything else      static files
@@ -20,6 +21,7 @@ import { aliasTarget, renderProduct, renderNotFound } from './render/pdp.mjs';
 import { renderCollection, renderWishlist } from './render/collection.mjs';
 import { renderInfoPage, INFO_PAGES } from './render/info.mjs';
 import { renderCraftPage } from './render/craft.mjs';
+import { renderCheckoutPage } from './render/checkout.mjs';
 import { renderCategory, categoryTarget } from './render/categories.mjs';
 import { root, readData, withIncludes } from './render/includes.mjs';
 import { searchIndex, searchSuggestions } from './render/search.mjs';
@@ -92,6 +94,9 @@ createServer((req, res) => {
   // Help pages: /faq, /shipping, /exchanges, /privacy, /terms, /care, /contact (render/info.mjs)
   const info = urlPath.match(/^\/([a-z]+)\/?$/);
   if (info && INFO_PAGES[info[1]]) { sendHtml(res, 200, renderInfoPage(info[1], readData())); return; }
+
+  // Checkout
+  if (/^\/checkout\/?$/.test(urlPath)) { sendHtml(res, 200, renderCheckoutPage(readData())); return; }
 
   // Wishlist
   if (/^\/wishlist\/?$/.test(urlPath)) { sendHtml(res, 200, renderWishlist(readData())); return; }

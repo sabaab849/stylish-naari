@@ -164,7 +164,7 @@
     <div class="bag-drawer__foot" data-bag-foot hidden>
       <div class="bag-drawer__total"><span>Subtotal</span><span data-bag-subtotal></span></div>
       <!-- Checkout goes to Shopify (assets/js/bag.js → Storefront API cartCreate → Shopify's checkout page) -->
-      <button class="button button--filled button--block" type="button" data-bag-checkout disabled aria-describedby="bag-checkout-note">Checkout</button>
+      <button class="button button--filled button--block" type="button" data-bag-checkout aria-describedby="bag-checkout-note">Checkout</button>
       <p class="bag-drawer__note" id="bag-checkout-note" data-bag-checkout-note aria-live="polite">Shipping is free across India. You’ll pay securely on the next page.</p>
       <!-- Ways to pay: same markup as render/pdp.mjs → paymentMethods(); keep the two in step -->
       <ul class="pay-methods bag-drawer__pay" aria-label="Ways to pay">

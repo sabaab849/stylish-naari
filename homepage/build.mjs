@@ -5,6 +5,7 @@
 //   dist/index.html              the homepage
 //   dist/sarees.html             every saree
 //   dist/wishlist.html           the saved list (filled in by shop.js)
+//   dist/checkout.html           guest checkout (the bag is read in the browser)
 //   dist/{faq,shipping,exchanges,privacy,terms,care,contact}.html   help and policy pages
 //   dist/craft.html              the Craft page
 //   dist/edits/<key>.html        one page per edit
@@ -19,6 +20,7 @@ import { renderProduct, renderNotFound, aliasTarget } from './render/pdp.mjs';
 import { renderCollection, renderWishlist } from './render/collection.mjs';
 import { renderInfoPage, INFO_PAGES } from './render/info.mjs';
 import { renderCraftPage } from './render/craft.mjs';
+import { renderCheckoutPage } from './render/checkout.mjs';
 import { renderCategory, categoryTarget, oldCategorySlugs } from './render/categories.mjs';
 import { root, readData, withIncludes } from './render/includes.mjs';
 import { searchIndex, searchSuggestions } from './render/search.mjs';
@@ -48,6 +50,7 @@ write('sarees.html', renderCollection(data, null));
 // header search index (render/search.mjs)
 writeFileSync(join(out, 'search-index.json'), JSON.stringify({ products: searchIndex(data), suggest: searchSuggestions(data) }));
 write('wishlist.html', renderWishlist(data));
+write('checkout.html', renderCheckoutPage(data));
 for (const slug of Object.keys(INFO_PAGES)) write(`${slug}.html`, renderInfoPage(slug, data));
 write('craft.html', renderCraftPage(data));
 for (const key of Object.keys(data.edits)) write(`edits/${key}.html`, renderCollection(data, key));

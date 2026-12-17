@@ -265,6 +265,17 @@ Gulabo, Lavanya: `_tools/convert-bandhani.ps1` + `add-bandhani.cjs`; Anaar is Ba
 Block print sarees (15): `_tools/convert-blockprint.ps1` + `add-blockprint.cjs`, then `set-captions.cjs` (the eleven WhatsApp
 "IMG-2026…" photos are a real shoot: photoshoot, no caption; Rekha, Syahi, Raat, Mehrab are AI) and `set-categories.cjs`.
 
+## Checkout page (`/checkout`, client brief, Dec 2026)
+
+Guest checkout on its own page (no site header or footer): a slim header (back, logo, "Secure checkout"), the form left, the order summary right (sticky from 1024px; a collapsible bar at the top below that), a quiet footer with the policy links. The drawer's **Checkout** button now goes here (`bag.js` → `goCheckout`, remembers the page in `sessionStorage["sn-from"]` for "Back to shopping" and "Edit bag", which reopens the drawer via `?bag=open`).
+- Files: `render/checkout.mjs` (markup; routes in `serve.mjs` / `build.mjs`), `assets/css/checkout.css`, `assets/js/checkout.js` (the screen), `assets/js/checkout-service.js` (the adapter layer: pricing, field rules, coupons, delivery and payment options, the Shopify hand-off). To change how checkout works, change the service, not the page.
+- **One cart owner:** `bag.js` (localStorage `sn-bag`). The page reads it through `SNBag.detail()`, changes it with `SNBag.step/remove`, and re-renders on `SNBag.onChange`. Never copy the cart into another store.
+- **Sections:** 1 Contact (email, +91 mobile, optional WhatsApp updates), 2 Delivery address (name, PIN, house, street, landmark, city, state, country India read-only; the delivery phone defaults to the mobile), 3 Delivery method, 4 Payment, then "Continue to payment · ₹ total". Fields reuse `info.css → .field`. Validation lives in the service (`validate`): Indian mobile 10 digits from 6–9, PIN 6 digits not starting 0; a complete PIN suggests the state only where the prefix is unambiguous (`stateForPin`).
+- **Delivery options** come from `products.json → store.checkout.delivery` (default: one complimentary option; free shipping across India is a fixed rule). Payment options are preferences only (UPI, card, net banking); **cash on delivery is deliberately not offered** (the business does not take it).
+- **Coupons:** none exist. `store.checkout.discounts` is an empty list (`{ code, type: "percent"|"fixed", value, minSubtotal?, startsAt?, endsAt? }`); never invent codes. With no local list and Shopify connected, a code is checked by Shopify (`remoteCoupon`, written from the docs, not yet run against a live store). A code that stops applying (smaller bag) is dropped with a message.
+- **Hand-off:** `handoff()` builds the Shopify `cartCreate` input (lines, email, phone, delivery address, discount code, payment preference as cart attributes) and the page redirects to the `checkoutUrl` Shopify returns (https only). Without `store.shopify.storeDomain` and `storefrontToken` it refuses with "Checkout isn't connected yet": no success screen, no order, no charge. No card or UPI data ever touches this site; the contact and address draft lives in `sessionStorage` (this tab) and is cleared on leaving for payment.
+- A saree with no confirmed price shows "Price to be confirmed" and blocks the button until removed.
+
 ## Policy pages
 
 `/shipping`, `/exchanges`, `/privacy`, `/terms` and `/faq` (copy in `render/info-content.mjs`, layout in `render/info.mjs`,

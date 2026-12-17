@@ -9,6 +9,7 @@ const data = JSON.parse(fs.readFileSync(file, 'utf8'));
 const MAX = 1.3;
 // slug → full crops.styling override (image index, zoom, centre, object-position)
 const FIX = {
+  surmai: { img: 0, s: 1.3, ox: '62%', oy: '93%', op: '62% 85%' }, // client, 16 Dec 2026: the circle follows the saree (grey body, gold border and pallu), not her face
   kumkum: { img: 3, s: 1.3, ox: '45%', oy: '55%', op: '50% 30%' }, // client portrait: the face sits low in the frame
   gulaabi: { img: 0, s: 1.3, ox: '50%', oy: '30%', op: '50% 10%' }, // was the close-up (no face): the full-length photo
   hiran: { img: 1, s: 1.3, ox: '50%', oy: '30%', op: '50% 15%' },   // first photo is now a close-up: the incense photo
