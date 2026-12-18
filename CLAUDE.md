@@ -160,6 +160,16 @@ change the token, never a page.
   originals in `model photography/AI model images (26 Nov 2026)/`), matched to their SN through the folded reference photo the
   client sent with each: `_tools/set-ai-models-26nov.cjs` (frame, card pos and the fall / pallu / colour / styled crop centres per
   photo), then make-detail-circles.mjs. Their reels (where they have one) were made from the older AI pictures.
+- Chunari new AI model photo (client, 18 Dec 2026): seated on stepwell stairs, `chunari-ai.jpg` (1024×1536, native size, never
+  upscaled; original in `model photography/AI model images (18 Dec 2026)/`), 3:4 frame from the bottom; the border / swatch slides
+  and circles are re-cut from it: `_tools/set-chunari-ai-18dec.cjs`, then make-slide-cuts.mjs and make-detail-circles.mjs.
+  Sawari the same day, same way (`sawari-ai.jpg`, seated before a painted sunset; `_tools/set-sawari-ai-18dec.cjs`): only slide 1
+  and the "As styled" circle change; its reel was made from the older AI picture.
+  New main photos, 18 Dec 2026 (all native size, never upscaled, JPEG q2 4:4:4; originals in `model photography/`): Gajraj (`gajraj-ai.jpg`,
+  1024×1536, shown whole), Lavanya (`lavanya-new.jpg`, 1122×1240 chat copy, 3:4 window cut at the left), Darbar (`darbar-new.jpg`, 1024×1444,
+  3:4 from the bottom), Haldi, Aasmaan and Megh (`*-new.jpg`, 1024×1536, shown whole). Each has `_tools/set-<slug>-photo-18dec.cjs`
+  (Gajraj: `set-gajraj-ai-18dec.cjs`), then make-slide-cuts.mjs and make-detail-circles.mjs for that slug. Only slide 1 and the "As styled"
+  circle change; the other slides and circles come from the real photos. Ask for full-size files where these are chat copies.
 - The second gallery slide always fills the frame edge to edge, never shown whole with bands at the sides (`images[].keepWhole: true` would show it whole with bands; the client tried it on Elaichi, 23 Nov 2026, and preferred the fill) (client,
   17 Nov 2026; `render/pdp.mjs`, after the views are built). Later slides keep their own `fit`.
 - Blouse piece (client, 18 Nov 2026): the last slide, role "blouse", caption "Blouse piece, actual product photograph", and

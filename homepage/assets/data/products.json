@@ -1465,6 +1465,20 @@
       },
       "images": [
         {
+          "src": "/assets/images/neel-standing.jpg",
+          "width": 1086,
+          "height": 1448,
+          "real": true,
+          "alt": "Neel worn standing before a painted forest backdrop: navy silk with woven lotus buti, an aqua zari pallu and border, a flower-braided plait over the shoulder",
+          "source": "model photography/Neel shoot (sent in chat 23 Nov 2026)/neel-standing.png",
+          "frame": {
+            "x": 0.045,
+            "y": 0.06,
+            "w": 0.91,
+            "h": 0.91
+          }
+        },
+        {
           "src": "/assets/images/neel.jpg",
           "width": 1092,
           "height": 1440,
@@ -1480,14 +1494,6 @@
             "w": 0.77,
             "h": 0.7786
           }
-        },
-        {
-          "src": "/assets/images/neel-standing.jpg",
-          "width": 1086,
-          "height": 1448,
-          "real": true,
-          "alt": "Neel worn standing before a painted forest backdrop: navy silk with woven lotus buti, an aqua zari pallu and border, a flower-braided plait over the shoulder",
-          "source": "model photography/Neel shoot (sent in chat 23 Nov 2026)/neel-standing.png"
         },
         {
           "src": "/assets/images/neel-colours-group.jpg",
@@ -1520,16 +1526,16 @@
       ],
       "crops": {
         "silhouette": {
-          "img": 0
+          "img": 1
         },
         "fall": {
-          "img": 0,
+          "img": 1,
           "s": 1.8,
           "ox": "56%",
           "oy": "94%"
         },
         "pallu": {
-          "img": 0,
+          "img": 1,
           "s": 2.18,
           "ox": "64%",
           "oy": "85%"
@@ -1541,7 +1547,7 @@
           "img": 4
         },
         "zari": {
-          "img": 0,
+          "img": 1,
           "s": 4.6,
           "ox": "45%",
           "oy": "68%"
@@ -1550,13 +1556,13 @@
           "img": 3
         },
         "motif": {
-          "img": 0,
+          "img": 1,
           "s": 5.6,
           "ox": "57%",
           "oy": "79%"
         },
         "colour": {
-          "img": 0,
+          "img": 1,
           "s": 1.6,
           "ox": "56%",
           "oy": "66%"
@@ -1565,7 +1571,7 @@
           "img": 4
         },
         "styling": {
-          "img": 0,
+          "img": 1,
           "s": 1.3,
           "ox": "62%",
           "oy": "37%",
@@ -1574,7 +1580,7 @@
       },
       "looks": [],
       "backdrop": {
-        "img": 0,
+        "img": 1,
         "pos": "50% 84%",
         "posMobile": "52% 60%"
       },
@@ -7980,15 +7986,17 @@
       },
       "images": [
         {
-          "src": "/assets/images/chunari-model.jpg",
-          "width": 1154,
-          "height": 1538,
-          "alt": "Chunari — a magenta Bandhani saree with white dots, a Madhubani-painted border and a gold tissue hem, worn standing against a warm beige wall",
+          "src": "/assets/images/chunari-ai.jpg",
+          "width": 1024,
+          "height": 1536,
+          "pos": "45% 35%",
+          "alt": "Chunari — a magenta Bandhani saree with white dots, a Madhubani-painted border and a gold tissue hem, worn seated on old stone stairs with the pallu spread down the steps",
+          "source": "model photography/AI model images (18 Dec 2026)/Chunari.png",
           "frame": {
             "x": 0,
-            "y": 0,
+            "y": 0.1111,
             "w": 1,
-            "h": 1.0004
+            "h": 0.8889
           }
         }
       ],
@@ -7999,51 +8007,51 @@
         "colour": {
           "img": 0,
           "s": 1.5,
-          "ox": "78%",
-          "oy": "50%",
-          "op": "50% 81%"
+          "ox": "55%",
+          "oy": "55%",
+          "op": "55% 55%"
         },
         "border": {
           "img": 0,
           "s": 2.4,
-          "ox": "69%",
-          "oy": "93%",
-          "op": "50% 100%"
+          "ox": "62%",
+          "oy": "88%",
+          "op": "62% 88%"
         },
         "swatch": {
           "img": 0,
           "s": 2.4,
-          "ox": "85%",
-          "oy": "38%",
-          "op": "50% 0%"
+          "ox": "52%",
+          "oy": "48%",
+          "op": "52% 48%"
         },
         "pallu": {
           "img": 0,
           "s": 1.6,
-          "ox": "100%",
-          "oy": "50%",
-          "op": "50% 5%"
+          "ox": "65%",
+          "oy": "72%",
+          "op": "65% 72%"
         },
         "motif": {
           "img": 0,
           "s": 2.6,
-          "ox": "81%",
-          "oy": "78%",
-          "op": "50% 100%"
+          "ox": "52%",
+          "oy": "76%",
+          "op": "52% 76%"
         },
         "styling": {
           "img": 0,
           "s": 1.3,
-          "ox": "44%",
-          "oy": "3%",
-          "op": "50% 0%"
+          "ox": "42%",
+          "oy": "28%",
+          "op": "42% 15%"
         }
       },
       "looks": [],
       "backdrop": {
         "img": 0,
-        "pos": "45% 60%",
-        "posMobile": "45% 60%"
+        "pos": "45% 35%",
+        "posMobile": "45% 35%"
       },
       "closer": {
         "heading": "Red, dotted by hand.",
@@ -8066,8 +8074,8 @@
       "detailCircles": {
         "styled": {
           "src": "/assets/images/detail/chunari-styled.jpg",
-          "from": "/assets/images/chunari-model.jpg|1.3|44%|3%|50% 0%",
-          "px": 888
+          "from": "/assets/images/chunari-ai.jpg|1.3|42%|28%|42% 15%",
+          "px": 788
         }
       },
       "slideCuts": {
@@ -8075,14 +8083,14 @@
           "src": "/assets/images/slides/chunari-border.jpg",
           "w": 1320,
           "h": 1760,
-          "from": "/assets/images/chunari-model.jpg|2.4|69%|93%|50% 100%|3/4",
+          "from": "/assets/images/chunari-ai.jpg|2.4|62%|88%|62% 88%|3/4",
           "px": 600
         },
         "swatch": {
           "src": "/assets/images/slides/chunari-swatch.jpg",
           "w": 1320,
           "h": 1760,
-          "from": "/assets/images/chunari-model.jpg|2.4|85%|38%|50% 0%|3/4",
+          "from": "/assets/images/chunari-ai.jpg|2.4|52%|48%|52% 48%|3/4",
           "px": 600
         }
       }
@@ -8846,16 +8854,16 @@
       },
       "images": [
         {
-          "src": "/assets/images/lavanya.jpg",
-          "width": 1101,
-          "height": 1429,
+          "src": "/assets/images/lavanya-new.jpg",
+          "width": 1122,
+          "height": 1240,
           "pos": "55% 45%",
-          "alt": "Lavanya — a lavender Bandhani saree with multicolour paisleys and a silver zari border, worn seated on a wooden bench",
-          "source": "model photography/Lavender Paisley Saree Portrait 1.png",
+          "alt": "Lavanya — a lavender saree with multicolour woven paisleys and a silver zari border, worn seated by a wooden pillar with a brass bowl of rose petals",
+          "source": "model photography/Lavanya shoot (18 Dec 2026)/Lavanya.png",
           "frame": {
-            "x": 0.0266,
+            "x": 0.16,
             "y": 0,
-            "w": 0.9734,
+            "w": 0.828,
             "h": 1
           }
         },
@@ -8878,8 +8886,8 @@
         "colour": {
           "img": 0,
           "s": 1.4,
-          "ox": "50%",
-          "oy": "60%"
+          "ox": "45%",
+          "oy": "75%"
         },
         "border": {
           "img": 1,
@@ -8896,21 +8904,21 @@
         "pallu": {
           "img": 0,
           "s": 1.8,
-          "ox": "78%",
-          "oy": "78%"
+          "ox": "75%",
+          "oy": "80%"
         },
         "motif": {
           "img": 0,
           "s": 2.6,
-          "ox": "75%",
-          "oy": "78%"
+          "ox": "60%",
+          "oy": "62%"
         },
         "styling": {
           "img": 0,
           "s": 1.3,
-          "ox": "50%",
-          "oy": "20%",
-          "op": "50% 15%"
+          "ox": "46%",
+          "oy": "33%",
+          "op": "46% 26%"
         }
       },
       "looks": [],
@@ -8978,8 +8986,8 @@
         },
         "styled": {
           "src": "/assets/images/detail/lavanya-styled.jpg",
-          "from": "/assets/images/lavanya.jpg|1.3|50%|20%|50% 15%",
-          "px": 847
+          "from": "/assets/images/lavanya-new.jpg|1.3|46%|33%|46% 26%",
+          "px": 863
         }
       },
       "slideCuts": {
@@ -10058,17 +10066,17 @@
       },
       "images": [
         {
-          "src": "/assets/images/darbar.jpg",
-          "width": 1055,
-          "height": 1491,
+          "src": "/assets/images/darbar-new.jpg",
+          "width": 1024,
+          "height": 1444,
           "pos": "50% 60%",
-          "alt": "Darbar — a black Kalamkari saree with painted animals and a magenta border, worn seated in a room hung with a painted tapestry",
-          "source": "model photography/Contemplative Woman in a Bespoke Sari.png",
+          "alt": "Darbar — a black Kalamkari saree with painted processions of elephants and palanquins, a green border, a magenta zari edge and a peacock pallu, worn standing and looking back over the shoulder",
+          "source": "model photography/AI model images (18 Dec 2026)/Darbar.png",
           "frame": {
             "x": 0,
-            "y": 0.0566,
+            "y": 0.0547,
             "w": 1,
-            "h": 0.9434
+            "h": 0.9453
           }
         },
         {
@@ -10089,8 +10097,8 @@
         "colour": {
           "img": 0,
           "s": 1.4,
-          "ox": "50%",
-          "oy": "60%"
+          "ox": "45%",
+          "oy": "55%"
         },
         "border": {
           "img": 1,
@@ -10107,21 +10115,21 @@
         "pallu": {
           "img": 0,
           "s": 1.8,
-          "ox": "80%",
-          "oy": "80%"
+          "ox": "55%",
+          "oy": "75%"
         },
         "motif": {
           "img": 0,
           "s": 2.6,
-          "ox": "80%",
-          "oy": "78%"
+          "ox": "62%",
+          "oy": "88%"
         },
         "styling": {
           "img": 0,
           "s": 1.3,
-          "ox": "40%",
-          "oy": "30%",
-          "op": "40% 20%"
+          "ox": "52%",
+          "oy": "21%",
+          "op": "52% 10%"
         }
       },
       "looks": [],
@@ -10189,8 +10197,8 @@
         },
         "styled": {
           "src": "/assets/images/detail/darbar-styled.jpg",
-          "from": "/assets/images/darbar.jpg|1.3|40%|30%|40% 20%",
-          "px": 812
+          "from": "/assets/images/darbar-new.jpg|1.3|52%|21%|52% 10%",
+          "px": 788
         }
       },
       "slideCuts": {
@@ -10460,18 +10468,12 @@
       },
       "images": [
         {
-          "src": "/assets/images/gajraj.jpg",
-          "width": 1079,
-          "height": 1457,
-          "pos": "40% 70%",
-          "alt": "Gajraj — a black Kalamkari saree with a saffron border and a magenta elephant pallu, worn seated against a red and blush backdrop",
-          "source": "model photography/Seated in a Vivid Elephant-Print Sari.png",
-          "frame": {
-            "x": 0,
-            "y": 0.18,
-            "w": 0.83,
-            "h": 0.8196
-          }
+          "src": "/assets/images/gajraj-ai.jpg",
+          "width": 1024,
+          "height": 1536,
+          "pos": "45% 35%",
+          "alt": "Gajraj — a black Kalamkari saree with a saffron border and a magenta pallu of painted elephants, worn standing on old stone stairs with the pallu flying out to the side",
+          "source": "model photography/AI model images (18 Dec 2026)/Gajraj.png"
         },
         {
           "src": "/assets/images/gajraj-original.jpg",
@@ -10492,7 +10494,7 @@
           "img": 0,
           "s": 1.4,
           "ox": "50%",
-          "oy": "60%"
+          "oy": "62%"
         },
         "border": {
           "img": 1,
@@ -10509,28 +10511,28 @@
         "pallu": {
           "img": 0,
           "s": 1.8,
-          "ox": "20%",
-          "oy": "85%"
+          "ox": "78%",
+          "oy": "22%"
         },
         "motif": {
           "img": 0,
           "s": 2.6,
-          "ox": "25%",
-          "oy": "82%"
+          "ox": "80%",
+          "oy": "19%"
         },
         "styling": {
           "img": 0,
           "s": 1.3,
-          "ox": "65%",
-          "oy": "45%",
-          "op": "60% 40%"
+          "ox": "46%",
+          "oy": "33%",
+          "op": "46% 26%"
         }
       },
       "looks": [],
       "backdrop": {
         "img": 0,
-        "pos": "40% 70%",
-        "posMobile": "40% 70%"
+        "pos": "45% 35%",
+        "posMobile": "45% 35%"
       },
       "closer": {
         "heading": "Black, carried by elephants.",
@@ -10591,23 +10593,23 @@
         },
         "styled": {
           "src": "/assets/images/detail/gajraj-styled.jpg",
-          "from": "/assets/images/gajraj.jpg|1.3|65%|45%|60% 40%",
-          "px": 830
+          "from": "/assets/images/gajraj-ai.jpg|1.3|46%|33%|46% 26%",
+          "px": 788
         }
       },
       "slideCuts": {
         "border": {
           "src": "/assets/images/slides/gajraj-border.jpg",
           "w": 1320,
-          "h": 1760,
-          "from": "/assets/images/gajraj-original.jpg|2.4|100%|0%||3/4",
+          "h": 1980,
+          "from": "/assets/images/gajraj-original.jpg|2.4|100%|0%||1024/1536",
           "px": 600
         },
         "swatch": {
           "src": "/assets/images/slides/gajraj-swatch.jpg",
           "w": 1320,
-          "h": 1760,
-          "from": "/assets/images/gajraj-original.jpg|2.4|59%|67%||3/4",
+          "h": 1980,
+          "from": "/assets/images/gajraj-original.jpg|2.4|59%|67%||1024/1536",
           "px": 600
         }
       }
@@ -13779,12 +13781,12 @@
       "galleryListed": true,
       "images": [
         {
-          "src": "/assets/images/haldi.jpg",
-          "width": 964,
-          "height": 1445,
-          "pos": "50% 30%",
-          "alt": "Haldi — a mustard saree with a pallu of trees, elephants and a lion, worn in front of a painted forest mural",
-          "source": "Subtract.png"
+          "src": "/assets/images/haldi-new.jpg",
+          "width": 1024,
+          "height": 1536,
+          "pos": "50% 40%",
+          "alt": "Haldi — a turmeric-yellow Banarasi saree with a broad gold zari border and a pallu woven with trees, an elephant and animals, worn seated on a velvet bench",
+          "source": "model photography/AI model images (18 Dec 2026)/Haldi.png"
         },
         {
           "src": "/assets/images/haldi-original.jpg",
@@ -13837,14 +13839,14 @@
         "fall": {
           "img": 0,
           "s": 1.5,
-          "ox": "50%",
-          "oy": "90%"
+          "ox": "45%",
+          "oy": "85%"
         },
         "pallu": {
           "img": 0,
           "s": 1.5,
           "ox": "60%",
-          "oy": "70%"
+          "oy": "75%"
         },
         "border": {
           "img": 3,
@@ -13873,8 +13875,8 @@
         "colour": {
           "img": 0,
           "s": 1.4,
-          "ox": "45%",
-          "oy": "40%"
+          "ox": "60%",
+          "oy": "60%"
         },
         "swatch": {
           "img": 2,
@@ -13885,9 +13887,9 @@
         "styling": {
           "img": 0,
           "s": 1.3,
-          "ox": "45%",
-          "oy": "20%",
-          "op": "45% 8%"
+          "ox": "62%",
+          "oy": "45%",
+          "op": "62% 36%"
         }
       },
       "looks": [],
@@ -13949,8 +13951,8 @@
         },
         "styled": {
           "src": "/assets/images/detail/haldi-styled.jpg",
-          "from": "/assets/images/haldi.jpg|1.3|45%|20%|45% 8%",
-          "px": 742
+          "from": "/assets/images/haldi-new.jpg|1.3|62%|45%|62% 36%",
+          "px": 788
         }
       }
     },
@@ -14250,17 +14252,17 @@
       "galleryListed": true,
       "images": [
         {
-          "src": "/assets/images/sawari.jpg",
-          "width": 1088,
-          "height": 1445,
-          "pos": "53% 50%",
-          "alt": "Sawari — a royal blue saree woven with gold elephants and camels, the pallu held open as she looks down at it",
-          "source": "Elegant Blue Silk Saree Portrait 1.png",
+          "src": "/assets/images/sawari-ai.jpg",
+          "width": 1024,
+          "height": 1536,
+          "pos": "40% 55%",
+          "alt": "Sawari — a royal blue silk saree woven with elephants, peacocks and paisleys, with a rani pink and gold zari border, worn seated before a painted sunset backdrop",
+          "source": "model photography/AI model images (18 Dec 2026)/Sawari.png",
           "frame": {
-            "x": 0.0768,
-            "y": 0.09,
-            "w": 0.9064,
-            "h": 0.91
+            "x": 0,
+            "y": 0.1111,
+            "w": 1,
+            "h": 0.8889
           }
         },
         {
@@ -14314,14 +14316,14 @@
         "fall": {
           "img": 0,
           "s": 1.5,
-          "ox": "55%",
-          "oy": "90%"
+          "ox": "25%",
+          "oy": "92%"
         },
         "pallu": {
           "img": 0,
           "s": 1.5,
-          "ox": "62%",
-          "oy": "60%"
+          "ox": "58%",
+          "oy": "74%"
         },
         "border": {
           "img": 3,
@@ -14350,8 +14352,8 @@
         "colour": {
           "img": 0,
           "s": 1.4,
-          "ox": "62%",
-          "oy": "48%"
+          "ox": "36%",
+          "oy": "72%"
         },
         "swatch": {
           "img": 2,
@@ -14362,16 +14364,16 @@
         "styling": {
           "img": 0,
           "s": 1.3,
-          "ox": "58%",
-          "oy": "34%",
-          "op": "58% 22%"
+          "ox": "35%",
+          "oy": "46%",
+          "op": "35% 36%"
         }
       },
       "looks": [],
       "backdrop": {
         "img": 0,
-        "pos": "62% 60%",
-        "posMobile": "62% 60%"
+        "pos": "40% 55%",
+        "posMobile": "40% 55%"
       },
       "closer": {
         "heading": "Royal blue, on parade.",
@@ -14426,8 +14428,8 @@
         },
         "styled": {
           "src": "/assets/images/detail/sawari-styled.jpg",
-          "from": "/assets/images/sawari.jpg|1.3|58%|34%|58% 22%",
-          "px": 837
+          "from": "/assets/images/sawari-ai.jpg|1.3|35%|46%|35% 36%",
+          "px": 788
         }
       }
     },
@@ -16610,18 +16612,12 @@
       "galleryListed": true,
       "images": [
         {
-          "src": "/assets/images/aasmaan.jpg",
-          "width": 1088,
-          "height": 1445,
-          "pos": "42% 50%",
-          "alt": "Aasmaan — a powder-blue striped saree with an embroidered flower border, the pallu swept up in an arc before a painted landscape",
-          "source": "Elegant Saree in a Painted Landscape 1.png",
-          "frame": {
-            "x": 0,
-            "y": 0.15,
-            "w": 0.8467,
-            "h": 0.85
-          }
+          "src": "/assets/images/aasmaan-new.jpg",
+          "width": 1024,
+          "height": 1536,
+          "pos": "50% 40%",
+          "alt": "Aasmaan — a sky-blue saree with fine gold zari stripes and a pallu hem embroidered with multicolour flowers, worn standing with the pallu swept out to the side",
+          "source": "model photography/AI model images (18 Dec 2026)/Aasmaan.png"
         },
         {
           "src": "/assets/images/aasmaan-folded.jpg",
@@ -16664,14 +16660,14 @@
         "fall": {
           "img": 0,
           "s": 1.5,
-          "ox": "55%",
-          "oy": "90%"
+          "ox": "65%",
+          "oy": "88%"
         },
         "pallu": {
           "img": 0,
           "s": 1.5,
-          "ox": "30%",
-          "oy": "50%"
+          "ox": "25%",
+          "oy": "45%"
         },
         "border": {
           "img": 2,
@@ -16700,8 +16696,8 @@
         "colour": {
           "img": 0,
           "s": 1.4,
-          "ox": "45%",
-          "oy": "50%"
+          "ox": "60%",
+          "oy": "55%"
         },
         "swatch": {
           "img": 3,
@@ -16712,9 +16708,9 @@
         "styling": {
           "img": 0,
           "s": 1.3,
-          "ox": "58%",
-          "oy": "42%",
-          "op": "58% 30%"
+          "ox": "62%",
+          "oy": "16%",
+          "op": "62% 0%"
         }
       },
       "looks": [],
@@ -16780,8 +16776,8 @@
         },
         "styled": {
           "src": "/assets/images/detail/aasmaan-styled.jpg",
-          "from": "/assets/images/aasmaan.jpg|1.3|58%|42%|58% 30%",
-          "px": 837
+          "from": "/assets/images/aasmaan-new.jpg|1.3|62%|16%|62% 0%",
+          "px": 788
         }
       }
     },
@@ -18233,12 +18229,12 @@
       "galleryListed": true,
       "images": [
         {
-          "src": "/assets/images/megh.jpg",
-          "width": 963,
-          "height": 1445,
-          "pos": "50% 30%",
-          "alt": "Megh — a lavender tissue saree with a pallu of green, pink and yellow flowers, worn with a plum blouse",
-          "source": "Lavender Saree Editorial Portrait 1.png"
+          "src": "/assets/images/megh-new.jpg",
+          "width": 1024,
+          "height": 1536,
+          "pos": "50% 40%",
+          "alt": "Megh — a slate-lavender tissue Banarasi saree woven with gold flowers and a multicolour floral pallu, worn seated on a carved wooden stool with the pallu draped over her knee",
+          "source": "model photography/AI model images (18 Dec 2026)/Megh.png"
         },
         {
           "src": "/assets/images/megh-original.jpg",
@@ -18280,14 +18276,14 @@
         "fall": {
           "img": 0,
           "s": 1.5,
-          "ox": "45%",
-          "oy": "90%"
+          "ox": "50%",
+          "oy": "88%"
         },
         "pallu": {
           "img": 0,
           "s": 1.5,
-          "ox": "72%",
-          "oy": "55%"
+          "ox": "60%",
+          "oy": "72%"
         },
         "weave": {
           "img": 2,
@@ -18304,7 +18300,7 @@
         "colour": {
           "img": 0,
           "s": 1.4,
-          "ox": "40%",
+          "ox": "45%",
           "oy": "55%"
         },
         "swatch": {
@@ -18316,9 +18312,9 @@
         "styling": {
           "img": 0,
           "s": 1.3,
-          "ox": "45%",
+          "ox": "50%",
           "oy": "20%",
-          "op": "45% 8%"
+          "op": "50% 2%"
         }
       },
       "looks": [],
@@ -18393,8 +18389,8 @@
         },
         "styled": {
           "src": "/assets/images/detail/megh-styled.jpg",
-          "from": "/assets/images/megh.jpg|1.3|45%|20%|45% 8%",
-          "px": 741
+          "from": "/assets/images/megh-new.jpg|1.3|50%|20%|50% 2%",
+          "px": 788
         }
       }
     },
