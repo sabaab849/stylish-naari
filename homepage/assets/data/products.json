@@ -17016,468 +17016,6 @@
       }
     },
     {
-      "slug": "shringaar",
-      "name": "Shringaar",
-      "nameMeaning": "adornment",
-      "descriptor": "Ivory with a red embroidered pallu",
-      "description": "Shringaar is crinkled ivory with small gold buta and a red edge, and a red pallu embroidered with large flowers and leaves in orange, pink, teal and green above a band of gold checks.",
-      "descriptionStatus": "draft",
-      "colourLine": "Ivory, finished in red.",
-      "colourLineStatus": "draft",
-      "styling": "Shown with a red blouse, a fine gold chain, small gold earrings, red flowers in a low bun and gold block-heel sandals.",
-      "stylingStatus": "draft",
-      "price": 43500,
-      "priceIsPlaceholder": false,
-      "isNew": true,
-      "edits": [
-        "contrast",
-        "festive"
-      ],
-      "categories": [
-        "banarasi",
-        "banarasi-premium-silk"
-      ],
-      "colours": [
-        {
-          "name": "Ivory",
-          "hex": "#F1EBDD",
-          "text": "#1F1A16"
-        },
-        {
-          "name": "Red",
-          "hex": "#B3142C",
-          "text": "#F6F1EA"
-        }
-      ],
-      "attributes": {
-        "fabric": "Kora silk",
-        "colourway": "Ivory",
-        "border": "Red edge; a band of gold checks on the pallu",
-        "motif": "Gold buta; embroidered flowers and leaves on the red pallu",
-        "length": null,
-        "blousePiece": "Included, unstitched (pictured)",
-        "weave": null,
-        "origin": null,
-        "availability": null,
-        "range": "Premium",
-        "silkMark": "catalogue: Premium (Silk Mark certified) — not verified",
-        "booti": "Gold buta"
-      },
-      "galleryListed": true,
-      "images": [
-        {
-          "src": "/assets/images/shringaar.jpg",
-          "width": 1156,
-          "height": 1445,
-          "pos": "50% 50%",
-          "alt": "Shringaar — an ivory saree with a red pallu embroidered with large flowers, worn in profile with the pallu swept out behind her",
-          "source": "Elegant Saree Portrait with Floral Draping 1.png",
-          "frame": {
-            "x": 0.0313,
-            "y": 0,
-            "w": 0.9375,
-            "h": 1
-          }
-        },
-        {
-          "src": "/assets/images/shringaar-original.jpg",
-          "width": 1200,
-          "height": 1800,
-          "role": "product",
-          "fit": "contain",
-          "bg": "#17161B",
-          "alt": "Shringaar, folded: the saree itself, ivory with a red embroidered pallu",
-          "source": "Drive: Original Product Photos - Pendrive / SN-028 – 01 (primary)",
-          "sn": "SN-028"
-        },
-        {
-          "src": "/assets/images/shringaar-print.jpg",
-          "width": 1200,
-          "height": 1800,
-          "role": "product",
-          "fit": "contain",
-          "alt": "Shringaar up close: gold buta; embroidered flowers and leaves on the red pallu",
-          "source": "Drive: Original Product Photos - Pendrive / SN-028 – 03 (whole)",
-          "sn": "SN-028",
-          "bg": "#F6F1EA"
-        },
-        {
-          "src": "/assets/images/shringaar-border.jpg",
-          "width": 1200,
-          "height": 1800,
-          "role": "product",
-          "fit": "contain",
-          "alt": "Shringaar: the border beside the print, red edge; a band of gold checks on the pallu",
-          "source": "Drive: Original Product Photos - Pendrive / SN-028 – 02 (whole)",
-          "sn": "SN-028",
-          "bg": "#F6F1EA"
-        },
-        {
-          "src": "/assets/images/shringaar-blouse.jpg",
-          "width": 1600,
-          "height": 2400,
-          "role": "blouse",
-          "fit": "cover",
-          "actual": true,
-          "alt": "Shringaar: the blouse piece",
-          "source": "Drive: 01 – Banarasi / Premium Silk / Original Product Photos – Pendrive / SN-028 – 05 – _DSC4727"
-        }
-      ],
-      "crops": {
-        "silhouette": {
-          "img": 0
-        },
-        "fall": {
-          "img": 0,
-          "s": 1.5,
-          "ox": "42%",
-          "oy": "92%"
-        },
-        "pallu": {
-          "img": 0,
-          "s": 1.5,
-          "ox": "75%",
-          "oy": "60%"
-        },
-        "border": {
-          "img": 3,
-          "s": 1.6,
-          "ox": "30%",
-          "oy": "50%"
-        },
-        "weave": {
-          "img": 2,
-          "s": 1.3,
-          "ox": "50%",
-          "oy": "50%"
-        },
-        "borderDetail": {
-          "img": 3,
-          "s": 1.8,
-          "ox": "30%",
-          "oy": "50%"
-        },
-        "motif": {
-          "img": 2,
-          "s": 1.6,
-          "ox": "50%",
-          "oy": "50%"
-        },
-        "colour": {
-          "img": 0,
-          "s": 1.4,
-          "ox": "40%",
-          "oy": "40%"
-        },
-        "swatch": {
-          "img": 2,
-          "s": 2,
-          "ox": "30%",
-          "oy": "70%"
-        },
-        "styling": {
-          "img": 0,
-          "s": 1.3,
-          "ox": "38%",
-          "oy": "22%",
-          "op": "38% 10%"
-        }
-      },
-      "looks": [],
-      "backdrop": {
-        "img": 0,
-        "pos": "75% 60%",
-        "posMobile": "75% 60%"
-      },
-      "closer": {
-        "heading": "Ivory, finished in red.",
-        "headingStatus": "draft",
-        "items": [
-          [
-            "Colour",
-            "Ivory and red"
-          ],
-          [
-            "Motif",
-            "Embroidered flowers"
-          ],
-          [
-            "Border",
-            "Red, gold checks"
-          ]
-        ]
-      },
-      "catalogueRow": 28,
-      "catalogueDescription": "Pure kora Handwoven fully kadwa all over silver and gold zari alfi booties with designer gold zari & multicolour resham pachmeena Kadhiyal contrast skirt border and designer rich pallu weave very much exclusive piece of Banarasi saree.",
-      "aliases": [
-        {
-          "slug": "ivory-kora-pachmeena-skirt-border"
-        }
-      ],
-      "video": {
-        "src": "/assets/video/shringaar-reel.mp4",
-        "srcSmall": "/assets/video/shringaar-reel-small.mp4",
-        "poster": "/assets/images/shringaar-reel-poster.jpg",
-        "width": 720,
-        "height": 1280,
-        "sources": [
-          "Drive saree clips / 031.mp4"
-        ]
-      },
-      "categoryEvidence": {
-        "banarasi": "Drive workbook \"Pendrive Photo Audit – Banarasi\": SN-028, Banarasi – Premium",
-        "banarasi-premium-silk": "Drive workbook \"Pendrive Photo Audit – Banarasi\": SN-028, Banarasi – Premium"
-      },
-      "detailCircles": {
-        "fabric": {
-          "src": "/assets/images/detail/shringaar-fabric.jpg",
-          "from": "/assets/images/shringaar-print.jpg|2|30%|75%|",
-          "px": 2000
-        },
-        "border": {
-          "src": "/assets/images/detail/shringaar-border.jpg",
-          "from": "/assets/images/shringaar-border.jpg|1.8|30%|50%|",
-          "px": 2222
-        },
-        "motif": {
-          "src": "/assets/images/detail/shringaar-motif.jpg",
-          "from": "/assets/images/shringaar-print.jpg|1.6|50%|50%|",
-          "px": 2500
-        },
-        "styled": {
-          "src": "/assets/images/detail/shringaar-styled.jpg",
-          "from": "/assets/images/shringaar.jpg|1.3|38%|22%|38% 10%",
-          "px": 889
-        }
-      }
-    },
-    {
-      "slug": "firoza",
-      "name": "Firoza",
-      "nameMeaning": "turquoise",
-      "descriptor": "Teal tissue with a gold zari pallu",
-      "description": "Firoza is teal tissue with a soft shimmer and gold leaf buta, a gold border of flowering scrolls and a pallu of gold ogee lattice.",
-      "descriptionStatus": "draft",
-      "colourLine": "Teal, lit with gold.",
-      "colourLineStatus": "draft",
-      "styling": "Shown with a matching sleeveless teal blouse, small stud earrings and a low bun.",
-      "stylingStatus": "draft",
-      "price": 19500,
-      "priceIsPlaceholder": false,
-      "isNew": true,
-      "edits": [
-        "jewel",
-        "festive"
-      ],
-      "categories": [
-        "banarasi",
-        "banarasi-premium-silk"
-      ],
-      "categoryEvidence": {
-        "banarasi": "Drive workbook \"Pendrive Photo Audit – Banarasi\": SN-048, Banarasi – Premium",
-        "banarasi-premium-silk": "Drive workbook \"Pendrive Photo Audit – Banarasi\": SN-048, Banarasi – Premium"
-      },
-      "colours": [
-        {
-          "name": "Teal",
-          "hex": "#1F5E5A",
-          "text": "#F6F1EA"
-        },
-        {
-          "name": "Zari gold",
-          "hex": "#D1C08E",
-          "text": "#1F1A16"
-        }
-      ],
-      "attributes": {
-        "fabric": "Tissue",
-        "colourway": "Teal",
-        "border": "Gold border of flowering scrolls",
-        "motif": "Gold leaf buta; ogee lattice on the pallu",
-        "length": null,
-        "blousePiece": null,
-        "weave": null,
-        "origin": null,
-        "availability": null,
-        "range": "Premium",
-        "silkMark": "catalogue: Premium (Silk Mark certified) — not verified",
-        "booti": "Gold leaf buta"
-      },
-      "galleryListed": true,
-      "images": [
-        {
-          "src": "/assets/images/firoza.jpg",
-          "width": 1134,
-          "height": 1445,
-          "pos": "75% 50%",
-          "alt": "Firoza — a teal tissue saree with gold leaf buta and a gold lattice pallu, worn standing with hands clasped",
-          "source": "Elegant Teal Silk Sari Portrait 1.png",
-          "frame": {
-            "x": 0.0634,
-            "y": 0.02,
-            "w": 0.9366,
-            "h": 0.98
-          }
-        },
-        {
-          "src": "/assets/images/firoza-original.jpg",
-          "width": 1200,
-          "height": 1800,
-          "role": "product",
-          "fit": "contain",
-          "bg": "#0F0D10",
-          "alt": "Firoza, folded: the saree itself, teal tissue with a gold zari pallu",
-          "source": "Drive: Original Product Photos - Pendrive / SN-048 – 01 (primary)",
-          "sn": "SN-048"
-        },
-        {
-          "src": "/assets/images/firoza-print.jpg",
-          "width": 1200,
-          "height": 1800,
-          "role": "product",
-          "fit": "contain",
-          "alt": "Firoza up close: gold leaf buta; ogee lattice on the pallu",
-          "source": "Drive: Original Product Photos - Pendrive / SN-048 – 03 (whole)",
-          "sn": "SN-048",
-          "bg": "#F6F1EA"
-        },
-        {
-          "src": "/assets/images/firoza-border.jpg",
-          "width": 1200,
-          "height": 1800,
-          "role": "product",
-          "fit": "contain",
-          "alt": "Firoza: the border beside the print, gold border of flowering scrolls",
-          "source": "Drive: Original Product Photos - Pendrive / SN-048 – 02 (whole)",
-          "sn": "SN-048",
-          "bg": "#F6F1EA"
-        }
-      ],
-      "crops": {
-        "silhouette": {
-          "img": 0
-        },
-        "fall": {
-          "img": 0,
-          "s": 1.5,
-          "ox": "75%",
-          "oy": "92%"
-        },
-        "pallu": {
-          "img": 0,
-          "s": 1.5,
-          "ox": "85%",
-          "oy": "55%"
-        },
-        "border": {
-          "img": 3,
-          "s": 1.6,
-          "ox": "30%",
-          "oy": "50%"
-        },
-        "weave": {
-          "img": 2,
-          "s": 1.3,
-          "ox": "50%",
-          "oy": "50%"
-        },
-        "borderDetail": {
-          "img": 3,
-          "s": 1.8,
-          "ox": "30%",
-          "oy": "50%"
-        },
-        "motif": {
-          "img": 2,
-          "s": 1.6,
-          "ox": "50%",
-          "oy": "50%"
-        },
-        "colour": {
-          "img": 0,
-          "s": 1.4,
-          "ox": "72%",
-          "oy": "55%"
-        },
-        "swatch": {
-          "img": 2,
-          "s": 2,
-          "ox": "30%",
-          "oy": "70%"
-        },
-        "styling": {
-          "img": 0,
-          "s": 1.3,
-          "ox": "78%",
-          "oy": "22%",
-          "op": "78% 10%"
-        }
-      },
-      "looks": [],
-      "backdrop": {
-        "img": 0,
-        "pos": "85% 55%",
-        "posMobile": "85% 55%"
-      },
-      "closer": {
-        "heading": "Teal, lit with gold.",
-        "headingStatus": "draft",
-        "items": [
-          [
-            "Colour",
-            "Teal and zari gold"
-          ],
-          [
-            "Motif",
-            "Gold leaf buta"
-          ],
-          [
-            "Border",
-            "Flowering scrolls"
-          ]
-        ]
-      },
-      "catalogueRow": 48,
-      "catalogueDescription": "Pure tissue kadhua weaved saree.",
-      "aliases": [
-        {
-          "slug": "teal-tissue-kadhua-weave"
-        }
-      ],
-      "video": {
-        "src": "/assets/video/firoza-reel.mp4",
-        "srcSmall": "/assets/video/firoza-reel-small.mp4",
-        "poster": "/assets/images/firoza-reel-poster.jpg",
-        "width": 720,
-        "height": 1280,
-        "sources": [
-          "Drive saree clips 2 / Sequence 55.mp4"
-        ]
-      },
-      "detailCircles": {
-        "fabric": {
-          "src": "/assets/images/detail/firoza-fabric.jpg",
-          "from": "/assets/images/firoza-print.jpg|2|30%|75%|",
-          "px": 1312
-        },
-        "border": {
-          "src": "/assets/images/detail/firoza-border.jpg",
-          "from": "/assets/images/firoza-border.jpg|1.8|30%|50%|",
-          "px": 1458
-        },
-        "motif": {
-          "src": "/assets/images/detail/firoza-motif.jpg",
-          "from": "/assets/images/firoza-print.jpg|1.6|50%|50%|",
-          "px": 1640
-        },
-        "styled": {
-          "src": "/assets/images/detail/firoza-styled.jpg",
-          "from": "/assets/images/firoza.jpg|1.3|78%|22%|78% 10%",
-          "px": 872
-        }
-      }
-    },
-    {
       "slug": "gulistan",
       "name": "Gulistan",
       "nameMeaning": "a rose garden",
@@ -17707,465 +17245,6 @@
           "src": "/assets/images/detail/gulistan-styled.jpg",
           "from": "/assets/images/gulistan.jpg|1.3|50%|24%|50% 12%",
           "px": 741
-        }
-      }
-    },
-    {
-      "slug": "basant",
-      "name": "Basant",
-      "nameMeaning": "the spring festival of yellow",
-      "descriptor": "Mustard brocade with colour squares",
-      "description": "Basant is mustard woven all over with gold zari flowers over soft blocks of pink, orange, green and teal, with a dense zari border and a fringed pallu.",
-      "descriptionStatus": "draft",
-      "colourLine": "Mustard, the colour of spring.",
-      "colourLineStatus": "draft",
-      "styling": "Shown with a bottle-green blouse, gold jhumka earrings, a gold bangle and a low bun.",
-      "stylingStatus": "draft",
-      "price": 31500,
-      "priceIsPlaceholder": false,
-      "isNew": true,
-      "edits": [
-        "bright",
-        "festive"
-      ],
-      "categories": [
-        "banarasi",
-        "banarasi-premium-silk"
-      ],
-      "categoryEvidence": {
-        "banarasi": "Drive workbook \"Pendrive Photo Audit – Banarasi\": SN-019, Banarasi – Premium",
-        "banarasi-premium-silk": "Drive workbook \"Pendrive Photo Audit – Banarasi\": SN-019, Banarasi – Premium"
-      },
-      "colours": [
-        {
-          "name": "Mustard",
-          "hex": "#D9A520",
-          "text": "#1F1A16"
-        },
-        {
-          "name": "Pink",
-          "hex": "#DB5082",
-          "text": "#1F1A16"
-        },
-        {
-          "name": "Teal",
-          "hex": "#3B9382",
-          "text": "#1F1A16"
-        }
-      ],
-      "attributes": {
-        "fabric": "Katan silk",
-        "colourway": "Mustard",
-        "border": "Dense zari border; fringed pallu",
-        "motif": "Zari flowers over blocks of pink, orange, green and teal",
-        "length": null,
-        "blousePiece": "Included, unstitched (pictured)",
-        "weave": null,
-        "origin": null,
-        "availability": null,
-        "range": "Premium",
-        "silkMark": "catalogue: Premium (Silk Mark certified) — not verified"
-      },
-      "galleryListed": true,
-      "images": [
-        {
-          "src": "/assets/images/basant.jpg",
-          "width": 963,
-          "height": 1445,
-          "pos": "50% 30%",
-          "alt": "Basant — a mustard brocade saree with blocks of pink, orange and teal under gold zari flowers, worn with a bottle-green blouse",
-          "source": "Golden Brocade Saree Portrait 1.png"
-        },
-        {
-          "src": "/assets/images/basant-original.jpg",
-          "width": 1200,
-          "height": 1800,
-          "role": "product",
-          "fit": "contain",
-          "bg": "#0E0E10",
-          "alt": "Basant, folded: the saree itself, mustard brocade with colour squares",
-          "source": "Drive: Original Product Photos - Pendrive / SN-019 – 01 (primary)",
-          "sn": "SN-019"
-        },
-        {
-          "src": "/assets/images/basant-print.jpg",
-          "width": 1200,
-          "height": 1800,
-          "role": "product",
-          "fit": "contain",
-          "alt": "Basant up close: zari flowers over blocks of pink, orange, green and teal",
-          "source": "Drive: Original Product Photos - Pendrive / SN-019 – 04 (whole)",
-          "sn": "SN-019",
-          "bg": "#F6F1EA"
-        },
-        {
-          "src": "/assets/images/basant-border.jpg",
-          "width": 1200,
-          "height": 1800,
-          "role": "product",
-          "fit": "contain",
-          "alt": "Basant: the border beside the print, dense zari border; fringed pallu",
-          "source": "Drive: Original Product Photos - Pendrive / SN-019 – 03 (whole)",
-          "sn": "SN-019",
-          "bg": "#F6F1EA"
-        },
-        {
-          "src": "/assets/images/basant-blouse.jpg",
-          "width": 1600,
-          "height": 2400,
-          "role": "blouse",
-          "fit": "cover",
-          "actual": true,
-          "alt": "Basant: the blouse piece",
-          "source": "Drive: 01 – Banarasi / Premium Silk / Original Product Photos – Pendrive / SN-019 – 05 – _DSC4640"
-        }
-      ],
-      "crops": {
-        "silhouette": {
-          "img": 0
-        },
-        "fall": {
-          "img": 0,
-          "s": 1.5,
-          "ox": "45%",
-          "oy": "90%"
-        },
-        "pallu": {
-          "img": 0,
-          "s": 1.5,
-          "ox": "62%",
-          "oy": "55%"
-        },
-        "border": {
-          "img": 3,
-          "s": 1.6,
-          "ox": "30%",
-          "oy": "50%"
-        },
-        "weave": {
-          "img": 2,
-          "s": 1.3,
-          "ox": "50%",
-          "oy": "50%"
-        },
-        "borderDetail": {
-          "img": 3,
-          "s": 1.8,
-          "ox": "30%",
-          "oy": "50%"
-        },
-        "motif": {
-          "img": 2,
-          "s": 1.6,
-          "ox": "50%",
-          "oy": "50%"
-        },
-        "colour": {
-          "img": 0,
-          "s": 1.4,
-          "ox": "45%",
-          "oy": "60%"
-        },
-        "swatch": {
-          "img": 2,
-          "s": 2,
-          "ox": "30%",
-          "oy": "70%"
-        },
-        "styling": {
-          "img": 0,
-          "s": 1.3,
-          "ox": "45%",
-          "oy": "22%",
-          "op": "45% 10%"
-        }
-      },
-      "looks": [],
-      "backdrop": {
-        "img": 0,
-        "pos": "62% 55%",
-        "posMobile": "62% 55%"
-      },
-      "closer": {
-        "heading": "Mustard, the colour of spring.",
-        "headingStatus": "draft",
-        "items": [
-          [
-            "Colour",
-            "Mustard and colour"
-          ],
-          [
-            "Motif",
-            "Zari flowers, colour blocks"
-          ],
-          [
-            "Border",
-            "Dense zari"
-          ]
-        ]
-      },
-      "catalogueRow": 19,
-      "catalogueDescription": "Pure katan silk cutwork rangkat Banarasi saree.",
-      "aliases": [
-        {
-          "slug": "yellow-katan-cutwork-rangkat"
-        }
-      ],
-      "video": {
-        "src": "/assets/video/basant-reel.mp4",
-        "srcSmall": "/assets/video/basant-reel-small.mp4",
-        "poster": "/assets/images/basant-reel-poster.jpg",
-        "width": 720,
-        "height": 1280,
-        "sources": [
-          "Drive saree clips / 017.mp4"
-        ]
-      },
-      "detailCircles": {
-        "fabric": {
-          "src": "/assets/images/detail/basant-fabric.jpg",
-          "from": "/assets/images/basant-print.jpg|2|30%|75%|",
-          "px": 2000
-        },
-        "border": {
-          "src": "/assets/images/detail/basant-border.jpg",
-          "from": "/assets/images/basant-border.jpg|1.8|30%|50%|",
-          "px": 2222
-        },
-        "motif": {
-          "src": "/assets/images/detail/basant-motif.jpg",
-          "from": "/assets/images/basant-print.jpg|1.6|50%|50%|",
-          "px": 2500
-        },
-        "styled": {
-          "src": "/assets/images/detail/basant-styled.jpg",
-          "from": "/assets/images/basant.jpg|1.3|45%|22%|45% 10%",
-          "px": 741
-        }
-      }
-    },
-    {
-      "slug": "moti",
-      "name": "Moti",
-      "nameMeaning": "a pearl",
-      "descriptor": "Ivory net with white floral embroidery",
-      "description": "Moti is ivory net over fine stripes, embroidered all over with white flowers and leaves, finished with a scalloped embroidered border.",
-      "descriptionStatus": "draft",
-      "colourLine": "Ivory, like a string of pearls.",
-      "colourLineStatus": "draft",
-      "styling": "Shown with a matching embroidered blouse, a pearl choker, pearl drop earrings, a pearl bracelet and a white flower in her hair.",
-      "stylingStatus": "draft",
-      "price": 14500,
-      "priceIsPlaceholder": false,
-      "isNew": true,
-      "edits": [
-        "soft",
-        "festive"
-      ],
-      "categories": [
-        "banarasi",
-        "banarasi-premium-silk"
-      ],
-      "colours": [
-        {
-          "name": "Ivory",
-          "hex": "#EDE5D8",
-          "text": "#1F1A16"
-        },
-        {
-          "name": "Champagne",
-          "hex": "#D8CBB5",
-          "text": "#1F1A16"
-        }
-      ],
-      "attributes": {
-        "fabric": "Kora silk",
-        "colourway": "Ivory",
-        "border": "Scalloped embroidered border",
-        "motif": "White embroidered flowers and leaves over fine stripes",
-        "length": null,
-        "blousePiece": null,
-        "weave": null,
-        "origin": null,
-        "availability": null,
-        "range": "Premium",
-        "silkMark": "catalogue: Premium (Silk Mark certified) — not verified"
-      },
-      "galleryListed": true,
-      "images": [
-        {
-          "src": "/assets/images/moti.jpg",
-          "width": 1107,
-          "height": 1445,
-          "pos": "50% 50%",
-          "alt": "Moti — an ivory net saree embroidered with white flowers and a scalloped border, worn seated with pearl jewellery",
-          "source": "Ivory Embroidered Saree Portrait 1.png",
-          "frame": {
-            "x": 0.0105,
-            "y": 0,
-            "w": 0.979,
-            "h": 1
-          }
-        },
-        {
-          "src": "/assets/images/moti-original.jpg",
-          "width": 1200,
-          "height": 1800,
-          "role": "product",
-          "fit": "contain",
-          "bg": "#05060A",
-          "alt": "Moti, folded: the saree itself, ivory net with white floral embroidery",
-          "source": "Drive: Original Product Photos - Pendrive / SN-010 – 01 (primary)",
-          "sn": "SN-010"
-        },
-        {
-          "src": "/assets/images/moti-print.jpg",
-          "width": 1200,
-          "height": 1800,
-          "role": "product",
-          "fit": "contain",
-          "alt": "Moti up close: white embroidered flowers and leaves over fine stripes",
-          "source": "Drive: Original Product Photos - Pendrive / SN-010 – 02 (whole)",
-          "sn": "SN-010",
-          "bg": "#F6F1EA"
-        },
-        {
-          "src": "/assets/images/moti-border.jpg",
-          "width": 1200,
-          "height": 1800,
-          "role": "product",
-          "fit": "contain",
-          "alt": "Moti: the border beside the print, scalloped embroidered border",
-          "source": "Drive: Original Product Photos - Pendrive / SN-010 – 03 (whole)",
-          "sn": "SN-010",
-          "bg": "#F6F1EA"
-        }
-      ],
-      "crops": {
-        "silhouette": {
-          "img": 0
-        },
-        "fall": {
-          "img": 0,
-          "s": 1.5,
-          "ox": "45%",
-          "oy": "90%"
-        },
-        "pallu": {
-          "img": 0,
-          "s": 1.5,
-          "ox": "70%",
-          "oy": "55%"
-        },
-        "border": {
-          "img": 3,
-          "s": 1.6,
-          "ox": "30%",
-          "oy": "50%"
-        },
-        "weave": {
-          "img": 2,
-          "s": 1.3,
-          "ox": "50%",
-          "oy": "50%"
-        },
-        "borderDetail": {
-          "img": 3,
-          "s": 1.8,
-          "ox": "30%",
-          "oy": "50%"
-        },
-        "motif": {
-          "img": 2,
-          "s": 1.6,
-          "ox": "50%",
-          "oy": "50%"
-        },
-        "colour": {
-          "img": 0,
-          "s": 1.4,
-          "ox": "45%",
-          "oy": "55%"
-        },
-        "swatch": {
-          "img": 2,
-          "s": 2,
-          "ox": "30%",
-          "oy": "70%"
-        },
-        "styling": {
-          "img": 0,
-          "s": 1.3,
-          "ox": "50%",
-          "oy": "24%",
-          "op": "50% 12%"
-        }
-      },
-      "looks": [],
-      "backdrop": {
-        "img": 0,
-        "pos": "70% 55%",
-        "posMobile": "70% 55%"
-      },
-      "closer": {
-        "heading": "Ivory, like a string of pearls.",
-        "headingStatus": "draft",
-        "items": [
-          [
-            "Colour",
-            "Ivory and champagne"
-          ],
-          [
-            "Motif",
-            "White embroidered flowers"
-          ],
-          [
-            "Border",
-            "Scalloped"
-          ]
-        ]
-      },
-      "catalogueRow": 10,
-      "catalogueDescription": "Pure kora and tissue strips weave on base with white resham floral embroidery work, scalloped design.",
-      "aliases": [
-        {
-          "slug": "ivory-kora-scalloped-embroidery"
-        }
-      ],
-      "video": {
-        "src": "/assets/video/moti-reel.mp4",
-        "srcSmall": "/assets/video/moti-reel-small.mp4",
-        "poster": "/assets/images/moti-reel-poster.jpg",
-        "width": 720,
-        "height": 1280,
-        "sources": [
-          "Drive saree clips / 002.mp4"
-        ]
-      },
-      "categoryEvidence": {
-        "banarasi": "Drive workbook \"Pendrive Photo Audit – Banarasi\": SN-010, Banarasi – Premium",
-        "banarasi-premium-silk": "Drive workbook \"Pendrive Photo Audit – Banarasi\": SN-010, Banarasi – Premium"
-      },
-      "detailCircles": {
-        "fabric": {
-          "src": "/assets/images/detail/moti-fabric.jpg",
-          "from": "/assets/images/moti-print.jpg|2|30%|75%|",
-          "px": 2000
-        },
-        "border": {
-          "src": "/assets/images/detail/moti-border.jpg",
-          "from": "/assets/images/moti-border.jpg|1.8|30%|50%|",
-          "px": 2222
-        },
-        "motif": {
-          "src": "/assets/images/detail/moti-motif.jpg",
-          "from": "/assets/images/moti-print.jpg|1.6|50%|50%|",
-          "px": 2500
-        },
-        "styled": {
-          "src": "/assets/images/detail/moti-styled.jpg",
-          "from": "/assets/images/moti.jpg|1.3|50%|24%|50% 12%",
-          "px": 852
         }
       }
     },
@@ -22390,11 +21469,11 @@
       }
     },
     {
-      "slug": "zamurrad",
-      "name": "Zamurrad",
-      "nameMeaning": "emerald",
+      "slug": "peepal",
+      "name": "Peepal",
+      "nameMeaning": "the peepal leaf",
       "descriptor": "Emerald with a gold lattice",
-      "description": "Zamurrad is a deep emerald woven all over with a gold lattice and small florets, framed by a wide gold border with a magenta edge.",
+      "description": "Peepal is a deep emerald woven all over with a gold lattice and small florets, framed by a wide gold border with a magenta edge.",
       "descriptionStatus": "draft",
       "colourLine": "Emerald, latticed in gold.",
       "colourLineStatus": "draft",
@@ -22451,7 +21530,7 @@
           "width": 1024,
           "height": 1536,
           "pos": "45% 35%",
-          "alt": "Zamurrad — a green saree with a gold jaal and a magenta border, worn seated on old stone steps",
+          "alt": "Peepal — a green saree with a gold jaal and a magenta border, worn seated on old stone steps",
           "source": "model photography/AI model images (26 Nov 2026)/Zamurrad (SN-066).png",
           "frame": {
             "x": 0,
@@ -22466,7 +21545,7 @@
           "height": 2400,
           "role": "product",
           "fit": "cover",
-          "alt": "Zamurrad, the saree itself: emerald with a gold lattice",
+          "alt": "Peepal, the saree itself: emerald with a gold lattice",
           "source": "Drive: 01 – Banarasi / Premium Semi-Silk / Original Product Photos – Pendrive / SN-066 – 01",
           "sn": "SN-066"
         },
@@ -22476,7 +21555,7 @@
           "height": 2400,
           "role": "product",
           "fit": "cover",
-          "alt": "Zamurrad up close: gold lattice with small florets",
+          "alt": "Peepal up close: gold lattice with small florets",
           "source": "Drive: 01 – Banarasi / Premium Semi-Silk / Original Product Photos – Pendrive / SN-066 – 04",
           "sn": "SN-066"
         },
@@ -22487,7 +21566,7 @@
           "role": "product",
           "fit": "cover",
           "actual": true,
-          "alt": "Zamurrad: the gold border beside the green jaal",
+          "alt": "Peepal: the gold border beside the green jaal",
           "source": "Drive: Original folded images / SN-066 – 03",
           "sn": "SN-066"
         },
@@ -22498,7 +21577,7 @@
           "role": "blouse",
           "fit": "cover",
           "actual": true,
-          "alt": "Zamurrad: the blouse piece",
+          "alt": "Peepal: the blouse piece",
           "source": "Drive: 2day / 91 / _DSC7054"
         }
       ],
@@ -22594,6 +21673,9 @@
         },
         {
           "slug": "semi-silk-sona-rupa-jamdani"
+        },
+        {
+          "slug": "zamurrad"
         }
       ],
       "video": {
@@ -22913,17 +21995,17 @@
       "galleryListed": true,
       "images": [
         {
-          "src": "/assets/images/khubani.jpg",
-          "width": 1086,
-          "height": 1448,
-          "pos": "52% 50%",
-          "alt": "Khubani — a peach saree with pastel woven flowers and a red edge, worn standing beneath hanging marigolds",
-          "source": "model photography/premium silk ai photography/Elegant Peach Floral Saree Portrait 1.png",
+          "src": "/assets/images/khubani-ai.jpg",
+          "width": 1024,
+          "height": 1536,
+          "pos": "50% 30%",
+          "alt": "Khubani — a peach Banarasi saree woven with pastel floral vines and a broad gold zari border edged in red, worn seated on a wooden bench, the pallu spread to the floor",
+          "source": "model photography/AI model images (18 Dec 2026)/Khubani.png",
           "frame": {
-            "x": 0.135,
-            "y": 0.22,
-            "w": 0.77,
-            "h": 0.77
+            "x": 0,
+            "y": 0.08,
+            "w": 1,
+            "h": 0.8889
           }
         },
         {
@@ -22975,12 +22057,12 @@
           "img": 0,
           "s": 1.5,
           "ox": "50%",
-          "oy": "92%"
+          "oy": "90%"
         },
         "pallu": {
           "img": 0,
           "s": 1.5,
-          "ox": "60%",
+          "ox": "55%",
           "oy": "55%"
         },
         "border": {
@@ -23010,8 +22092,8 @@
         "colour": {
           "img": 0,
           "s": 1.4,
-          "ox": "50%",
-          "oy": "65%"
+          "ox": "52%",
+          "oy": "62%"
         },
         "swatch": {
           "img": 2,
@@ -23022,16 +22104,16 @@
         "styling": {
           "img": 0,
           "s": 1.3,
-          "ox": "50%",
-          "oy": "42%",
-          "op": "50% 30%"
+          "ox": "45%",
+          "oy": "24%",
+          "op": "45% 15%"
         }
       },
       "looks": [],
       "backdrop": {
         "img": 0,
-        "pos": "60% 55%",
-        "posMobile": "60% 55%"
+        "pos": "50% 30%",
+        "posMobile": "50% 30%"
       },
       "closer": {
         "heading": "Apricot, with a red edge.",
@@ -23086,8 +22168,8 @@
         },
         "styled": {
           "src": "/assets/images/detail/khubani-styled.jpg",
-          "from": "/assets/images/khubani.jpg|1.3|50%|42%|50% 30%",
-          "px": 835
+          "from": "/assets/images/khubani-ai.jpg|1.3|45%|24%|45% 15%",
+          "px": 788
         }
       }
     },
@@ -25162,11 +24244,11 @@
       }
     },
     {
-      "slug": "amavas",
-      "name": "Amavas",
-      "nameMeaning": "the moonless night",
+      "slug": "koyal",
+      "name": "Koyal",
+      "nameMeaning": "the cuckoo",
       "descriptor": "Black with ivory paisleys and a floral border",
-      "description": "Amavas is a black malmal set with large ivory paisleys and leaf motifs, bordered by a vine of ivory, red, yellow and turquoise flowers.",
+      "description": "Koyal is a black malmal set with large ivory paisleys and leaf motifs, bordered by a vine of ivory, red, yellow and turquoise flowers.",
       "descriptionStatus": "draft",
       "colourLine": "Black, lit by flowers.",
       "colourLineStatus": "draft",
@@ -25222,7 +24304,7 @@
           "width": 1024,
           "height": 1536,
           "pos": "45% 35%",
-          "alt": "Amavas — a black saree with large woven buta and a colourful floral border, worn seated on red velvet",
+          "alt": "Koyal — a black saree with large woven buta and a colourful floral border, worn seated on red velvet",
           "source": "model photography/AI model images (26 Nov 2026)/Amavas (SN-074).png",
           "frame": {
             "x": 0,
@@ -25237,7 +24319,7 @@
           "height": 2400,
           "role": "product",
           "fit": "cover",
-          "alt": "Amavas, the saree itself: black with ivory paisleys and a floral border",
+          "alt": "Koyal, the saree itself: black with ivory paisleys and a floral border",
           "source": "Drive: 01 – Banarasi / Premium Semi-Silk / Original Product Photos – Pendrive / SN-074 – 01",
           "sn": "SN-074"
         },
@@ -25247,7 +24329,7 @@
           "height": 1912,
           "role": "product",
           "fit": "cover",
-          "alt": "Amavas up close: large ivory paisleys and leaves",
+          "alt": "Koyal up close: large ivory paisleys and leaves",
           "source": "Drive: 01 – Banarasi / Premium Semi-Silk / Original Product Photos – Pendrive / SN-074 – 03",
           "sn": "SN-074"
         },
@@ -25257,7 +24339,7 @@
           "height": 1968,
           "role": "product",
           "fit": "cover",
-          "alt": "Amavas, another view: vine border of ivory, red, yellow and turquoise flowers",
+          "alt": "Koyal, another view: vine border of ivory, red, yellow and turquoise flowers",
           "source": "Drive: 01 – Banarasi / Premium Semi-Silk / Original Product Photos – Pendrive / SN-074 – 04",
           "sn": "SN-074"
         },
@@ -25268,7 +24350,7 @@
           "role": "product",
           "fit": "cover",
           "actual": true,
-          "alt": "Amavas: the border, up close",
+          "alt": "Koyal: the border, up close",
           "source": "Drive: 01 – Banarasi / Premium Semi-Silk / Original Product Photos – Pendrive / SN-074 – 01 (primary) – _SKS6621 (cropped: 0.1, 0.42, 0.5)"
         }
       ],
@@ -25361,6 +24443,9 @@
       "aliases": [
         {
           "slug": "black-malmal-cotton-banarasi"
+        },
+        {
+          "slug": "amavas"
         }
       ],
       "video": {
@@ -25454,18 +24539,12 @@
       "galleryListed": true,
       "images": [
         {
-          "src": "/assets/images/shikara.jpg",
+          "src": "/assets/images/shikara-ai.jpg",
           "width": 1024,
           "height": 1536,
-          "pos": "50% 50%",
-          "alt": "Shikara — a royal blue saree woven with pink paisleys, worn standing between carved temple pillars",
-          "source": "model photography/premium silk ai photography/Heritage Temple Saree Portrait 1.png",
-          "frame": {
-            "x": 0.0556,
-            "y": 0.18,
-            "w": 0.8888,
-            "h": 0.79
-          }
+          "pos": "35% 30%",
+          "alt": "Shikara — a royal blue saree with a deep border and pallu of woven paisleys in orange, rani pink and sky blue, worn standing full length against an olive green backdrop",
+          "source": "model photography/AI model images (18 Dec 2026)/Shikara.png"
         },
         {
           "src": "/assets/images/shikara-original.jpg",
@@ -25505,14 +24584,14 @@
         "fall": {
           "img": 0,
           "s": 1.5,
-          "ox": "45%",
+          "ox": "40%",
           "oy": "90%"
         },
         "pallu": {
           "img": 0,
           "s": 1.5,
-          "ox": "60%",
-          "oy": "55%"
+          "ox": "68%",
+          "oy": "60%"
         },
         "border": {
           "img": 3,
@@ -25553,16 +24632,16 @@
         "styling": {
           "img": 0,
           "s": 1.3,
-          "ox": "47%",
-          "oy": "39%",
-          "op": "47% 27%"
+          "ox": "28%",
+          "oy": "20%",
+          "op": "28% 10%"
         }
       },
       "looks": [],
       "backdrop": {
         "img": 0,
-        "pos": "60% 55%",
-        "posMobile": "60% 55%"
+        "pos": "35% 30%",
+        "posMobile": "35% 30%"
       },
       "closer": {
         "heading": "Royal blue, woven with paisleys.",
@@ -25612,7 +24691,7 @@
         },
         "styled": {
           "src": "/assets/images/detail/shikara-styled.jpg",
-          "from": "/assets/images/shikara.jpg|1.3|47%|39%|47% 27%",
+          "from": "/assets/images/shikara-ai.jpg|1.3|28%|20%|28% 10%",
           "px": 788
         }
       }
@@ -26366,18 +25445,12 @@
       "galleryListed": true,
       "images": [
         {
-          "src": "/assets/images/gulaal.jpg",
+          "src": "/assets/images/gulaal-new.jpg",
           "width": 1024,
-          "height": 1535,
-          "pos": "60% 50%",
-          "alt": "Gulaal — a red saree with zari stripes and a rose-pink pallu, worn standing before a plaster arch with clay pots",
-          "source": "model photography/premium silk ai photography/Modern Muse in a Red Sari 1.png",
-          "frame": {
-            "x": 0.1343,
-            "y": 0.18,
-            "w": 0.8657,
-            "h": 0.77
-          }
+          "height": 1536,
+          "pos": "45% 40%",
+          "alt": "Gulaal — a rose-pink Banarasi saree woven with gold, with a red pallu of striped zari borders, worn standing among red roses and looking back over the shoulder",
+          "source": "model photography/AI model images (18 Dec 2026)/Gulaal.png"
         },
         {
           "src": "/assets/images/gulaal-original.jpg",
@@ -26417,14 +25490,14 @@
         "fall": {
           "img": 0,
           "s": 1.5,
-          "ox": "55%",
+          "ox": "45%",
           "oy": "85%"
         },
         "pallu": {
           "img": 0,
           "s": 1.5,
-          "ox": "68%",
-          "oy": "50%"
+          "ox": "40%",
+          "oy": "55%"
         },
         "border": {
           "img": 3,
@@ -26453,8 +25526,8 @@
         "colour": {
           "img": 0,
           "s": 1.4,
-          "ox": "60%",
-          "oy": "40%"
+          "ox": "40%",
+          "oy": "38%"
         },
         "swatch": {
           "img": 2,
@@ -26465,9 +25538,9 @@
         "styling": {
           "img": 0,
           "s": 1.3,
-          "ox": "55%",
-          "oy": "39%",
-          "op": "55% 27%"
+          "ox": "45%",
+          "oy": "16%",
+          "op": "45% 0%"
         }
       },
       "looks": [],
@@ -26529,7 +25602,7 @@
         },
         "styled": {
           "src": "/assets/images/detail/gulaal-styled.jpg",
-          "from": "/assets/images/gulaal.jpg|1.3|55%|39%|55% 27%",
+          "from": "/assets/images/gulaal-new.jpg|1.3|45%|16%|45% 0%",
           "px": 788
         }
       }

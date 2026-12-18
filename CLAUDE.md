@@ -164,12 +164,20 @@ change the token, never a page.
   upscaled; original in `model photography/AI model images (18 Dec 2026)/`), 3:4 frame from the bottom; the border / swatch slides
   and circles are re-cut from it: `_tools/set-chunari-ai-18dec.cjs`, then make-slide-cuts.mjs and make-detail-circles.mjs.
   Sawari the same day, same way (`sawari-ai.jpg`, seated before a painted sunset; `_tools/set-sawari-ai-18dec.cjs`): only slide 1
-  and the "As styled" circle change; its reel was made from the older AI picture.
+  and the "As styled" circle change; its reel was made from the older AI picture. Khubani likewise (`khubani-ai.jpg`, seated on a
+  bench, chin on her hands; `_tools/set-khubani-ai-18dec.cjs`); its reel was made from the older picture. Shikara likewise
+  (`shikara-ai.jpg`, standing full length, shown whole with no frame; `_tools/set-shikara-ai-18dec.cjs`).
   New main photos, 18 Dec 2026 (all native size, never upscaled, JPEG q2 4:4:4; originals in `model photography/`): Gajraj (`gajraj-ai.jpg`,
   1024×1536, shown whole), Lavanya (`lavanya-new.jpg`, 1122×1240 chat copy, 3:4 window cut at the left), Darbar (`darbar-new.jpg`, 1024×1444,
   3:4 from the bottom), Haldi, Aasmaan and Megh (`*-new.jpg`, 1024×1536, shown whole). Each has `_tools/set-<slug>-photo-18dec.cjs`
   (Gajraj: `set-gajraj-ai-18dec.cjs`), then make-slide-cuts.mjs and make-detail-circles.mjs for that slug. Only slide 1 and the "As styled"
   circle change; the other slides and circles come from the real photos. Ask for full-size files where these are chat copies.
+- Discontinued (client, 18 Dec 2026): Shringaar, Firoza, Basant and Moti (Banarasi Premium silk) are removed from the catalogue, with every photo,
+  circle and reel named after them (`_tools/remove-discontinued-18dec.cjs`). Do not re-run older add-*.cjs scripts that still list them. Basanti
+  (Kasni's colour) is a different saree and stays.
+- Renamed (client, 18 Dec 2026: names must be simple and in the site's style): Amavas → Koyal ("the cuckoo"), Zamurrad → Peepal ("the peepal leaf"),
+  slug included (`_tools/rename-semi-silk-18dec.cjs`; the old addresses 301 to the new ones through `aliases`). Image and video file names keep
+  the old slug. Older scripts in `_tools` that name these two (set-ai-models-26nov.cjs, add-semi-silk.cjs …) need 'koyal' / 'peepal' if re-run.
 - The second gallery slide always fills the frame edge to edge, never shown whole with bands at the sides (`images[].keepWhole: true` would show it whole with bands; the client tried it on Elaichi, 23 Nov 2026, and preferred the fill) (client,
   17 Nov 2026; `render/pdp.mjs`, after the views are built). Later slides keep their own `fit`.
 - Blouse piece (client, 18 Nov 2026): the last slide, role "blouse", caption "Blouse piece, actual product photograph", and
