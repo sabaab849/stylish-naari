@@ -926,6 +926,10 @@ a.pdp-colours__chip { display: block; } /* colour siblings: each chip links to t
 .pdp-info__price { margin-top: var(--space-2xs); }
 .pdp-colours { margin-top: var(--space-md); }
 .pdp-info__description { margin-top: var(--space-md); }
+/* products.json → notes[]: a short notice under the description (Airavat's custom colour option, client 23 Dec 2026).
+   Label Inter Tight 500 in ink over Inter 400 secondary: weight and colour make the hierarchy, never size. */
+.pdp-info__notice { margin-top: var(--space-sm); max-width: 30em; font-size: var(--font-size-body); line-height: var(--line-height-body, 1.6); color: var(--color-text-secondary); }
+.pdp-info__notice-label { font-family: var(--font-display); font-weight: var(--font-weight-medium, 500); color: var(--color-text); }
 .pdp-info__actions { margin-top: var(--space-lg); }
 .pdp-trust { margin-top: var(--space-md); }
 .pdp-trust__list { margin-top: var(--space-sm); }

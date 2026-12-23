@@ -279,6 +279,7 @@ function renderInfo(p, data, index, total) {
       ${hasPrice ? `<p class="pdp-info__price" data-price data-variant-price-text>${formatPrice(price)}</p>` : ''}
       ${renderColourChoice(p, data)}
       ${p.description ? `<p class="pdp-info__description">${esc(p.description)}</p>` : ''}
+      ${(p.notes || []).map((n) => `<p class="pdp-info__notice"><span class="pdp-info__notice-label">${esc(n.label)}:</span> ${esc(n.text)}</p>`).join('')}
       <div class="pdp-info__actions" data-pdp-cta>
         ${button}
       </div>${renderTrust(p, data)}

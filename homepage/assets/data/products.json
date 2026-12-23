@@ -16983,7 +16983,13 @@
           "from": "/assets/images/airavat.jpg|1.3|45%|24%|45% 12%",
           "px": 741
         }
-      }
+      },
+      "notes": [
+        {
+          "label": "Custom Colour Option",
+          "text": "This saree comes in its original white base, making it suitable for custom dyeing. It can be dyed in a colour of your choice to complement your personal style. Please note that the final colour may vary slightly depending on the dyeing process."
+        }
+      ]
     },
     {
       "slug": "megh",

@@ -250,6 +250,9 @@ change the token, never a page.
 - Booti work (client, 23 Nov 2026): sarees whose close-up slides show booti (small separate motifs repeated over the body: woven,
   embroidered or block-printed) carry `attributes.booti`, a "Booti work" row always shown under the price like the blouse piece,
   and match booti / buti / buta in search. List and wording: `_tools/set-booti.cjs` (46 sarees; checked by eye on the close-ups).
+- Product notices (client, 23 Dec 2026): `products.json → notes[]` = `{ label, text }`, shown under the description as one paragraph with
+  the label run in (Inter Tight 500 ink, then Inter 400 secondary, same size; `render/pdp.mjs`, `pdp.css` → `.pdp-info__notice`). First:
+  Airavat's "Custom Colour Option" (white base, can be custom dyed; final colour may vary).
 - Phone (≤767): full-width swipe gallery with a horizontal thumbnail strip under it; details below. Nothing sticky
   below 1024px except the buy bar (`pdp.js` swipe mode is `max-width: 767px`).
 
