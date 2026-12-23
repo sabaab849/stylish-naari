@@ -13067,18 +13067,12 @@
       "galleryListed": true,
       "images": [
         {
-          "src": "/assets/images/kattha.jpg",
-          "width": 1086,
-          "height": 1445,
-          "pos": "50% 50%",
-          "alt": "Kattha — a deep brown saree with gold floral sprays on the pallu, worn in profile with the pallu swept out behind her",
-          "source": "Refined Brown Saree Editorial Portrait 1.png",
-          "frame": {
-            "x": 0.006,
-            "y": 0.01,
-            "w": 0.9879,
-            "h": 0.99
-          }
+          "src": "/assets/images/kattha-ai.jpg",
+          "width": 1024,
+          "height": 1536,
+          "pos": "35% 30%",
+          "alt": "Kattha — a deep brown saree with a copper border and gold embroidered floral buti on the hem and pallu, worn standing full length with the pallu flying out against a grey backdrop",
+          "source": "model photography/AI model images (23 Dec 2026)/Kattha.png"
         },
         {
           "src": "/assets/images/kattha-original.jpg",
@@ -13121,14 +13115,14 @@
         "fall": {
           "img": 0,
           "s": 1.5,
-          "ox": "40%",
+          "ox": "30%",
           "oy": "92%"
         },
         "pallu": {
           "img": 0,
           "s": 1.5,
-          "ox": "60%",
-          "oy": "50%"
+          "ox": "78%",
+          "oy": "70%"
         },
         "border": {
           "img": 3,
@@ -13157,8 +13151,8 @@
         "colour": {
           "img": 0,
           "s": 1.4,
-          "ox": "50%",
-          "oy": "45%"
+          "ox": "40%",
+          "oy": "55%"
         },
         "swatch": {
           "img": 2,
@@ -13169,16 +13163,16 @@
         "styling": {
           "img": 0,
           "s": 1.3,
-          "ox": "38%",
-          "oy": "27%",
-          "op": "38% 15%"
+          "ox": "30%",
+          "oy": "24%",
+          "op": "30% 12%"
         }
       },
       "looks": [],
       "backdrop": {
         "img": 0,
-        "pos": "60% 50%",
-        "posMobile": "60% 50%"
+        "pos": "35% 30%",
+        "posMobile": "35% 30%"
       },
       "closer": {
         "heading": "Deep brown, flowering in gold.",
@@ -13237,8 +13231,8 @@
         },
         "styled": {
           "src": "/assets/images/detail/kattha-styled.jpg",
-          "from": "/assets/images/kattha.jpg|1.3|38%|27%|38% 15%",
-          "px": 835
+          "from": "/assets/images/kattha-ai.jpg|1.3|30%|24%|30% 12%",
+          "px": 788
         }
       }
     },
@@ -13301,18 +13295,12 @@
       "galleryListed": true,
       "images": [
         {
-          "src": "/assets/images/sosan.jpg",
-          "width": 1088,
-          "height": 1445,
-          "pos": "47% 50%",
-          "alt": "Sosan — a deep purple saree woven with orange peonies, worn seated on a cane-backed chair",
-          "source": "Regal Purple Saree Portrait 1.png",
-          "frame": {
-            "x": 0.1014,
-            "y": 0.25,
-            "w": 0.7371,
-            "h": 0.74
-          }
+          "src": "/assets/images/sosan-new.jpg",
+          "width": 1024,
+          "height": 1536,
+          "pos": "40% 40%",
+          "alt": "Sosan — a purple Banarasi saree woven with large orange and lilac peonies and a broad lilac zari border, worn seated side-on on a carved wooden bench",
+          "source": "model photography/AI model images (23 Dec 2026)/Sosan.png"
         },
         {
           "src": "/assets/images/sosan-original.jpg",
@@ -13366,12 +13354,12 @@
           "img": 0,
           "s": 1.5,
           "ox": "40%",
-          "oy": "90%"
+          "oy": "88%"
         },
         "pallu": {
           "img": 0,
           "s": 1.5,
-          "ox": "55%",
+          "ox": "70%",
           "oy": "60%"
         },
         "border": {
@@ -13401,7 +13389,7 @@
         "colour": {
           "img": 0,
           "s": 1.4,
-          "ox": "40%",
+          "ox": "50%",
           "oy": "75%"
         },
         "swatch": {
@@ -13413,16 +13401,16 @@
         "styling": {
           "img": 0,
           "s": 1.3,
-          "ox": "62%",
-          "oy": "52%",
-          "op": "62% 40%"
+          "ox": "40%",
+          "oy": "36%",
+          "op": "40% 28%"
         }
       },
       "looks": [],
       "backdrop": {
         "img": 0,
-        "pos": "55% 60%",
-        "posMobile": "55% 60%"
+        "pos": "50% 60%",
+        "posMobile": "50% 60%"
       },
       "closer": {
         "heading": "Purple, in full bloom.",
@@ -13477,8 +13465,8 @@
         },
         "styled": {
           "src": "/assets/images/detail/sosan-styled.jpg",
-          "from": "/assets/images/sosan.jpg|1.3|62%|52%|62% 40%",
-          "px": 837
+          "from": "/assets/images/sosan-new.jpg|1.3|40%|36%|40% 28%",
+          "px": 788
         }
       }
     },
@@ -13541,18 +13529,12 @@
       "galleryListed": true,
       "images": [
         {
-          "src": "/assets/images/khus.jpg",
-          "width": 1085,
-          "height": 1445,
-          "pos": "50% 50%",
-          "alt": "Khus — a sheer sage tissue saree with pastel rosette medallions on the pallu, worn standing with hands clasped",
-          "source": "Sage Silk Saree Portrait 1.png",
-          "frame": {
-            "x": 0.0056,
-            "y": 0.01,
-            "w": 0.9889,
-            "h": 0.99
-          }
+          "src": "/assets/images/khus-ai.jpg",
+          "width": 1024,
+          "height": 1536,
+          "pos": "50% 25%",
+          "alt": "Khus — a sage green saree with woven buti, a zari border and coloured square motifs on the pallu, worn in profile with a jasmine-wound plait against a dappled brown backdrop",
+          "source": "model photography/AI model images (23 Dec 2026)/Khus.png"
         },
         {
           "src": "/assets/images/khus-original.jpg",
@@ -13605,14 +13587,14 @@
         "fall": {
           "img": 0,
           "s": 1.5,
-          "ox": "50%",
-          "oy": "90%"
+          "ox": "55%",
+          "oy": "94%"
         },
         "pallu": {
           "img": 0,
           "s": 1.5,
-          "ox": "60%",
-          "oy": "50%"
+          "ox": "55%",
+          "oy": "66%"
         },
         "border": {
           "img": 3,
@@ -13641,7 +13623,7 @@
         "colour": {
           "img": 0,
           "s": 1.4,
-          "ox": "45%",
+          "ox": "62%",
           "oy": "55%"
         },
         "swatch": {
@@ -13654,15 +13636,15 @@
           "img": 0,
           "s": 1.3,
           "ox": "50%",
-          "oy": "24%",
-          "op": "50% 12%"
+          "oy": "15%",
+          "op": "50% 5%"
         }
       },
       "looks": [],
       "backdrop": {
         "img": 0,
-        "pos": "60% 50%",
-        "posMobile": "60% 50%"
+        "pos": "50% 25%",
+        "posMobile": "50% 25%"
       },
       "closer": {
         "heading": "Sage, cool as vetiver.",
@@ -13717,8 +13699,8 @@
         },
         "styled": {
           "src": "/assets/images/detail/khus-styled.jpg",
-          "from": "/assets/images/khus.jpg|1.3|50%|24%|50% 12%",
-          "px": 835
+          "from": "/assets/images/khus-ai.jpg|1.3|50%|15%|50% 5%",
+          "px": 788
         }
       }
     },
@@ -14011,18 +13993,12 @@
       "galleryListed": true,
       "images": [
         {
-          "src": "/assets/images/rani.jpg",
-          "width": 1088,
-          "height": 1445,
-          "pos": "52% 50%",
-          "alt": "Rani — a rani pink silk saree with a floral pallu, worn standing in front of a dark painted floral wall",
-          "source": "Vintage Floral Saree Portrait 1.png",
-          "frame": {
-            "x": 0.0618,
-            "y": 0.08,
-            "w": 0.9164,
-            "h": 0.92
-          }
+          "src": "/assets/images/rani-new.jpg",
+          "width": 1024,
+          "height": 1536,
+          "pos": "45% 45%",
+          "alt": "Rani — a rani-pink Paithani saree with cream and gold polka dots, a floral border and a cream pallu woven with red and green flowers, worn seated on the floor against a cushion",
+          "source": "model photography/AI model images (23 Dec 2026)/Rani.png"
         },
         {
           "src": "/assets/images/rani-original.jpg",
@@ -14075,14 +14051,14 @@
         "fall": {
           "img": 0,
           "s": 1.5,
-          "ox": "55%",
-          "oy": "92%"
+          "ox": "30%",
+          "oy": "88%"
         },
         "pallu": {
           "img": 0,
           "s": 1.5,
-          "ox": "70%",
-          "oy": "58%"
+          "ox": "75%",
+          "oy": "75%"
         },
         "border": {
           "img": 3,
@@ -14111,7 +14087,7 @@
         "colour": {
           "img": 0,
           "s": 1.4,
-          "ox": "50%",
+          "ox": "60%",
           "oy": "50%"
         },
         "swatch": {
@@ -14123,16 +14099,16 @@
         "styling": {
           "img": 0,
           "s": 1.3,
-          "ox": "52%",
-          "oy": "29%",
-          "op": "52% 17%"
+          "ox": "38%",
+          "oy": "32%",
+          "op": "38% 22%"
         }
       },
       "looks": [],
       "backdrop": {
         "img": 0,
-        "pos": "70% 58%",
-        "posMobile": "70% 58%"
+        "pos": "60% 60%",
+        "posMobile": "60% 60%"
       },
       "closer": {
         "heading": "Rani pink, crowned in gold.",
@@ -14187,8 +14163,8 @@
         },
         "styled": {
           "src": "/assets/images/detail/rani-styled.jpg",
-          "from": "/assets/images/rani.jpg|1.3|52%|29%|52% 17%",
-          "px": 837
+          "from": "/assets/images/rani-new.jpg|1.3|38%|32%|38% 22%",
+          "px": 788
         }
       }
     },
@@ -14735,18 +14711,12 @@
       "galleryListed": true,
       "images": [
         {
-          "src": "/assets/images/mor.jpg",
-          "width": 1088,
-          "height": 1445,
-          "pos": "50% 50%",
-          "alt": "Mor — an emerald silk saree with a pallu of peacocks and flowers and a mustard edge, worn in profile against a terracotta wall",
-          "source": "Elegant Forest-Green Saree Portrait 1.png",
-          "frame": {
-            "x": 0.002,
-            "y": 0,
-            "w": 0.9961,
-            "h": 1
-          }
+          "src": "/assets/images/mor-ai.jpg",
+          "width": 1024,
+          "height": 1536,
+          "pos": "58% 35%",
+          "alt": "Mor — a bottle-green Banarasi silk with gold buti, a mustard-edged zari border and a pallu of peacocks and birds among white flowers, worn standing on a dark wooden staircase, looking back over her shoulder",
+          "source": "model photography/AI model images (23 Dec 2026)/Mor.png"
         },
         {
           "src": "/assets/images/mor-original.jpg",
@@ -14799,14 +14769,14 @@
         "fall": {
           "img": 0,
           "s": 1.5,
-          "ox": "45%",
-          "oy": "90%"
+          "ox": "55%",
+          "oy": "93%"
         },
         "pallu": {
           "img": 0,
           "s": 1.5,
-          "ox": "72%",
-          "oy": "72%"
+          "ox": "62%",
+          "oy": "68%"
         },
         "border": {
           "img": 3,
@@ -14835,8 +14805,8 @@
         "colour": {
           "img": 0,
           "s": 1.4,
-          "ox": "55%",
-          "oy": "38%"
+          "ox": "62%",
+          "oy": "45%"
         },
         "swatch": {
           "img": 2,
@@ -14847,16 +14817,16 @@
         "styling": {
           "img": 0,
           "s": 1.3,
-          "ox": "47%",
-          "oy": "24%",
-          "op": "47% 12%"
+          "ox": "60%",
+          "oy": "26%",
+          "op": "60% 14%"
         }
       },
       "looks": [],
       "backdrop": {
         "img": 0,
-        "pos": "72% 72%",
-        "posMobile": "72% 72%"
+        "pos": "58% 35%",
+        "posMobile": "58% 35%"
       },
       "closer": {
         "heading": "Emerald, where the peacocks walk.",
@@ -14911,8 +14881,8 @@
         },
         "styled": {
           "src": "/assets/images/detail/mor-styled.jpg",
-          "from": "/assets/images/mor.jpg|1.3|47%|24%|47% 12%",
-          "px": 837
+          "from": "/assets/images/mor-ai.jpg|1.3|60%|26%|60% 14%",
+          "px": 788
         }
       }
     },
@@ -14977,12 +14947,12 @@
       "galleryListed": true,
       "images": [
         {
-          "src": "/assets/images/palash.jpg",
-          "width": 963,
-          "height": 1445,
-          "pos": "50% 30%",
-          "alt": "Palash — a sheer orange saree with a wide violet, green and zari border, worn with a violet brocade blouse",
-          "source": "Elegant Indian Saree Portrait 1.png"
+          "src": "/assets/images/palash-new.jpg",
+          "width": 1024,
+          "height": 1536,
+          "pos": "60% 30%",
+          "alt": "Palash — a sheer orange saree with small flowering stems and a wide ivory, violet, green and yellow diamond border across the pallu, worn looking back over the shoulder with a pink flower in her hair",
+          "source": "model photography/AI model images (23 Dec 2026)/Palash.png"
         },
         {
           "src": "/assets/images/palash-original.jpg",
@@ -15035,14 +15005,14 @@
         "fall": {
           "img": 0,
           "s": 1.5,
-          "ox": "50%",
+          "ox": "60%",
           "oy": "90%"
         },
         "pallu": {
           "img": 0,
           "s": 1.5,
           "ox": "62%",
-          "oy": "55%"
+          "oy": "60%"
         },
         "border": {
           "img": 3,
@@ -15071,8 +15041,8 @@
         "colour": {
           "img": 0,
           "s": 1.4,
-          "ox": "45%",
-          "oy": "60%"
+          "ox": "75%",
+          "oy": "85%"
         },
         "swatch": {
           "img": 2,
@@ -15083,16 +15053,16 @@
         "styling": {
           "img": 0,
           "s": 1.3,
-          "ox": "50%",
-          "oy": "23%",
-          "op": "50% 11%"
+          "ox": "58%",
+          "oy": "20%",
+          "op": "58% 10%"
         }
       },
       "looks": [],
       "backdrop": {
         "img": 0,
-        "pos": "62% 55%",
-        "posMobile": "62% 55%"
+        "pos": "62% 40%",
+        "posMobile": "62% 40%"
       },
       "closer": {
         "heading": "Orange, ablaze.",
@@ -15147,8 +15117,8 @@
         },
         "styled": {
           "src": "/assets/images/detail/palash-styled.jpg",
-          "from": "/assets/images/palash.jpg|1.3|50%|23%|50% 11%",
-          "px": 741
+          "from": "/assets/images/palash-new.jpg|1.3|58%|20%|58% 10%",
+          "px": 788
         }
       }
     },
@@ -15207,17 +15177,17 @@
       "galleryListed": true,
       "images": [
         {
-          "src": "/assets/images/mehfil.jpg",
-          "width": 1132,
-          "height": 1445,
-          "pos": "50% 50%",
-          "alt": "Mehfil — a magenta silk saree with a wide gold medallion border, worn against a wall painted with roses",
-          "source": "Elegant Magenta Saree Portrait 1.png",
+          "src": "/assets/images/mehfil-ai.jpg",
+          "width": 1024,
+          "height": 1536,
+          "pos": "45% 35%",
+          "alt": "Mehfil — a rani pink saree with woven floral buti and a broad gold medallion border and pallu, worn perched on an armchair, laughing with one hand raised to her forehead",
+          "source": "model photography/AI model images (23 Dec 2026)/Mehfil.png",
           "frame": {
-            "x": 0.0357,
-            "y": 0.03,
-            "w": 0.9287,
-            "h": 0.97
+            "x": 0,
+            "y": 0.08,
+            "w": 1,
+            "h": 0.8889
           }
         },
         {
@@ -15272,14 +15242,14 @@
         "fall": {
           "img": 0,
           "s": 1.5,
-          "ox": "50%",
-          "oy": "90%"
+          "ox": "20%",
+          "oy": "84%"
         },
         "pallu": {
           "img": 0,
           "s": 1.5,
-          "ox": "60%",
-          "oy": "55%"
+          "ox": "75%",
+          "oy": "75%"
         },
         "border": {
           "img": 3,
@@ -15308,8 +15278,8 @@
         "colour": {
           "img": 0,
           "s": 1.4,
-          "ox": "45%",
-          "oy": "60%"
+          "ox": "25%",
+          "oy": "62%"
         },
         "swatch": {
           "img": 2,
@@ -15320,16 +15290,16 @@
         "styling": {
           "img": 0,
           "s": 1.3,
-          "ox": "50%",
-          "oy": "29%",
-          "op": "50% 17%"
+          "ox": "45%",
+          "oy": "24%",
+          "op": "45% 14%"
         }
       },
       "looks": [],
       "backdrop": {
         "img": 0,
-        "pos": "60% 55%",
-        "posMobile": "60% 55%"
+        "pos": "45% 35%",
+        "posMobile": "45% 35%"
       },
       "closer": {
         "heading": "Magenta, ringed in gold.",
@@ -15384,8 +15354,8 @@
         },
         "styled": {
           "src": "/assets/images/detail/mehfil-styled.jpg",
-          "from": "/assets/images/mehfil.jpg|1.3|50%|29%|50% 17%",
-          "px": 871
+          "from": "/assets/images/mehfil-ai.jpg|1.3|45%|24%|45% 14%",
+          "px": 788
         }
       }
     },
@@ -15445,12 +15415,12 @@
       "galleryListed": true,
       "images": [
         {
-          "src": "/assets/images/mishri.jpg",
-          "width": 963,
-          "height": 1445,
-          "pos": "50% 30%",
-          "alt": "Mishri — a peach tissue saree with a violet pallu of parrots and flowering branches, worn standing in a pale studio",
-          "source": "Elegant Peacock Motif Silk Saree 1.png"
+          "src": "/assets/images/mishri-new.jpg",
+          "width": 1024,
+          "height": 1536,
+          "pos": "40% 55%",
+          "alt": "Mishri — a peach tissue saree with gold buta, a violet zari border and a violet pallu of flowering branches, worn seated on the floor beside a wooden side table and a bowl of marigolds",
+          "source": "model photography/AI model images (23 Dec 2026)/Mishri.png"
         },
         {
           "src": "/assets/images/mishri-original.jpg",
@@ -15503,14 +15473,14 @@
         "fall": {
           "img": 0,
           "s": 1.5,
-          "ox": "50%",
-          "oy": "90%"
+          "ox": "35%",
+          "oy": "85%"
         },
         "pallu": {
           "img": 0,
           "s": 1.5,
           "ox": "72%",
-          "oy": "55%"
+          "oy": "75%"
         },
         "border": {
           "img": 3,
@@ -15540,7 +15510,7 @@
           "img": 0,
           "s": 1.4,
           "ox": "45%",
-          "oy": "55%"
+          "oy": "75%"
         },
         "swatch": {
           "img": 2,
@@ -15551,16 +15521,16 @@
         "styling": {
           "img": 0,
           "s": 1.3,
-          "ox": "50%",
-          "oy": "24%",
-          "op": "50% 12%"
+          "ox": "42%",
+          "oy": "45%",
+          "op": "42% 35%"
         }
       },
       "looks": [],
       "backdrop": {
         "img": 0,
-        "pos": "72% 55%",
-        "posMobile": "72% 55%"
+        "pos": "60% 60%",
+        "posMobile": "60% 60%"
       },
       "closer": {
         "heading": "Peach, sugared with gold.",
@@ -15615,8 +15585,8 @@
         },
         "styled": {
           "src": "/assets/images/detail/mishri-styled.jpg",
-          "from": "/assets/images/mishri.jpg|1.3|50%|24%|50% 12%",
-          "px": 741
+          "from": "/assets/images/mishri-new.jpg|1.3|42%|45%|42% 35%",
+          "px": 788
         }
       }
     },
@@ -17011,239 +16981,6 @@
         "styled": {
           "src": "/assets/images/detail/airavat-styled.jpg",
           "from": "/assets/images/airavat.jpg|1.3|45%|24%|45% 12%",
-          "px": 741
-        }
-      }
-    },
-    {
-      "slug": "gulistan",
-      "name": "Gulistan",
-      "nameMeaning": "a rose garden",
-      "descriptor": "Ivory with embroidered roses",
-      "description": "Gulistan is ivory with a fine slub texture, embroidered all over with trailing rose sprays in pink, wine and sage, gathered into a dense floral border along the pallu.",
-      "descriptionStatus": "draft",
-      "colourLine": "Ivory, in a rose garden.",
-      "colourLineStatus": "draft",
-      "styling": "Shown with a matching embroidered blouse, a fine gold choker, small hoop earrings and long loose waves.",
-      "stylingStatus": "draft",
-      "price": 15500,
-      "priceIsPlaceholder": false,
-      "isNew": true,
-      "edits": [
-        "soft"
-      ],
-      "categories": [
-        "banarasi",
-        "banarasi-premium-silk"
-      ],
-      "colours": [
-        {
-          "name": "Ivory",
-          "hex": "#EFE8DC",
-          "text": "#1F1A16"
-        },
-        {
-          "name": "Wine",
-          "hex": "#8E2346",
-          "text": "#F6F1EA"
-        },
-        {
-          "name": "Rose",
-          "hex": "#E08A9A",
-          "text": "#1F1A16"
-        }
-      ],
-      "attributes": {
-        "fabric": "Kora silk",
-        "colourway": "Ivory",
-        "border": "Dense embroidered rose border on the pallu",
-        "motif": "Trailing rose sprays in pink, wine and sage",
-        "length": null,
-        "blousePiece": "Included, unstitched (pictured)",
-        "weave": null,
-        "origin": null,
-        "availability": null,
-        "range": "Premium",
-        "silkMark": "catalogue: Premium (Silk Mark certified) — not verified"
-      },
-      "galleryListed": true,
-      "images": [
-        {
-          "src": "/assets/images/gulistan.jpg",
-          "width": 963,
-          "height": 1445,
-          "pos": "50% 30%",
-          "alt": "Gulistan — an ivory saree embroidered all over with pink and wine roses, worn standing facing the camera",
-          "source": "Floral Embroidered Saree Portrait 1.png"
-        },
-        {
-          "src": "/assets/images/gulistan-original.jpg",
-          "width": 1200,
-          "height": 1800,
-          "role": "product",
-          "fit": "contain",
-          "bg": "#06070B",
-          "alt": "Gulistan, folded: the saree itself, ivory with embroidered roses",
-          "source": "Drive: Original Product Photos - Pendrive / SN-025 – 01 (primary)",
-          "sn": "SN-025"
-        },
-        {
-          "src": "/assets/images/gulistan-print.jpg",
-          "width": 1200,
-          "height": 1800,
-          "role": "product",
-          "fit": "contain",
-          "alt": "Gulistan up close: trailing rose sprays in pink, wine and sage",
-          "source": "Drive: Original Product Photos - Pendrive / SN-025 – 03 (whole)",
-          "sn": "SN-025",
-          "bg": "#F6F1EA"
-        },
-        {
-          "src": "/assets/images/gulistan-border.jpg",
-          "width": 1200,
-          "height": 1800,
-          "role": "product",
-          "fit": "contain",
-          "alt": "Gulistan: the border beside the print, dense embroidered rose border on the pallu",
-          "source": "Drive: Original Product Photos - Pendrive / SN-025 – 02 (whole)",
-          "sn": "SN-025",
-          "bg": "#F6F1EA"
-        },
-        {
-          "src": "/assets/images/gulistan-blouse.jpg",
-          "width": 1600,
-          "height": 2400,
-          "role": "blouse",
-          "fit": "cover",
-          "actual": true,
-          "alt": "Gulistan: the blouse piece",
-          "source": "Drive: 01 – Banarasi / Premium Silk / Original Product Photos – Pendrive / SN-025 – 05 – _DSC4570"
-        }
-      ],
-      "crops": {
-        "silhouette": {
-          "img": 0
-        },
-        "fall": {
-          "img": 0,
-          "s": 1.5,
-          "ox": "45%",
-          "oy": "90%"
-        },
-        "pallu": {
-          "img": 0,
-          "s": 1.5,
-          "ox": "65%",
-          "oy": "60%"
-        },
-        "border": {
-          "img": 3,
-          "s": 1.6,
-          "ox": "30%",
-          "oy": "50%"
-        },
-        "weave": {
-          "img": 2,
-          "s": 1.3,
-          "ox": "50%",
-          "oy": "50%"
-        },
-        "borderDetail": {
-          "img": 3,
-          "s": 1.8,
-          "ox": "30%",
-          "oy": "50%"
-        },
-        "motif": {
-          "img": 2,
-          "s": 1.6,
-          "ox": "50%",
-          "oy": "50%"
-        },
-        "colour": {
-          "img": 0,
-          "s": 1.4,
-          "ox": "40%",
-          "oy": "55%"
-        },
-        "swatch": {
-          "img": 2,
-          "s": 2,
-          "ox": "30%",
-          "oy": "70%"
-        },
-        "styling": {
-          "img": 0,
-          "s": 1.3,
-          "ox": "50%",
-          "oy": "24%",
-          "op": "50% 12%"
-        }
-      },
-      "looks": [],
-      "backdrop": {
-        "img": 0,
-        "pos": "65% 60%",
-        "posMobile": "65% 60%"
-      },
-      "closer": {
-        "heading": "Ivory, in a rose garden.",
-        "headingStatus": "draft",
-        "items": [
-          [
-            "Colour",
-            "Ivory, wine and rose"
-          ],
-          [
-            "Motif",
-            "Trailing rose sprays"
-          ],
-          [
-            "Border",
-            "Embroidered roses"
-          ]
-        ]
-      },
-      "catalogueRow": 25,
-      "catalogueDescription": "Pure kora with multicolour resham meenakari floral jungla pattern embroidery Banarasi saree.",
-      "aliases": [
-        {
-          "slug": "ivory-kora-meenakari-jungla-embroidery"
-        }
-      ],
-      "video": {
-        "src": "/assets/video/gulistan-reel.mp4",
-        "srcSmall": "/assets/video/gulistan-reel-small.mp4",
-        "poster": "/assets/images/gulistan-reel-poster.jpg",
-        "width": 720,
-        "height": 1280,
-        "sources": [
-          "Drive saree clips / 007.mp4"
-        ]
-      },
-      "categoryEvidence": {
-        "banarasi": "Drive workbook \"Pendrive Photo Audit – Banarasi\": SN-025, Banarasi – Premium",
-        "banarasi-premium-silk": "Drive workbook \"Pendrive Photo Audit – Banarasi\": SN-025, Banarasi – Premium"
-      },
-      "detailCircles": {
-        "fabric": {
-          "src": "/assets/images/detail/gulistan-fabric.jpg",
-          "from": "/assets/images/gulistan-print.jpg|2|30%|75%|",
-          "px": 600
-        },
-        "border": {
-          "src": "/assets/images/detail/gulistan-border.jpg",
-          "from": "/assets/images/gulistan-border.jpg|1.8|30%|50%|",
-          "px": 667
-        },
-        "motif": {
-          "src": "/assets/images/detail/gulistan-motif.jpg",
-          "from": "/assets/images/gulistan-print.jpg|1.6|50%|50%|",
-          "px": 750
-        },
-        "styled": {
-          "src": "/assets/images/detail/gulistan-styled.jpg",
-          "from": "/assets/images/gulistan.jpg|1.3|50%|24%|50% 12%",
           "px": 741
         }
       }

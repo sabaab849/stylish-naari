@@ -166,7 +166,11 @@ change the token, never a page.
   Sawari the same day, same way (`sawari-ai.jpg`, seated before a painted sunset; `_tools/set-sawari-ai-18dec.cjs`): only slide 1
   and the "As styled" circle change; its reel was made from the older AI picture. Khubani likewise (`khubani-ai.jpg`, seated on a
   bench, chin on her hands; `_tools/set-khubani-ai-18dec.cjs`); its reel was made from the older picture. Shikara likewise
-  (`shikara-ai.jpg`, standing full length, shown whole with no frame; `_tools/set-shikara-ai-18dec.cjs`).
+  (`shikara-ai.jpg`, standing full length, shown whole with no frame; `_tools/set-shikara-ai-18dec.cjs`). Kattha (client, 23 Dec
+  2026) likewise (`kattha-ai.jpg`, standing full length, pallu flying, shown whole; `_tools/set-kattha-ai-23dec.cjs`; original in
+  `model photography/AI model images (23 Dec 2026)/`); its reel was made from the older picture. Khus the same day, same way
+  (`khus-ai.jpg`, in profile with a jasmine plait, shown whole; `_tools/set-khus-ai-23dec.cjs`). Mehfil too (`mehfil-ai.jpg`, perched
+  on an armchair, laughing; 3:4 frame y 0.08; `_tools/set-mehfil-ai-23dec.cjs`).
   New main photos, 18 Dec 2026 (all native size, never upscaled, JPEG q2 4:4:4; originals in `model photography/`): Gajraj (`gajraj-ai.jpg`,
   1024×1536, shown whole), Lavanya (`lavanya-new.jpg`, 1122×1240 chat copy, 3:4 window cut at the left), Darbar (`darbar-new.jpg`, 1024×1444,
   3:4 from the bottom), Haldi, Aasmaan and Megh (`*-new.jpg`, 1024×1536, shown whole). Each has `_tools/set-<slug>-photo-18dec.cjs`
@@ -175,6 +179,7 @@ change the token, never a page.
 - Discontinued (client, 18 Dec 2026): Shringaar, Firoza, Basant and Moti (Banarasi Premium silk) are removed from the catalogue, with every photo,
   circle and reel named after them (`_tools/remove-discontinued-18dec.cjs`). Do not re-run older add-*.cjs scripts that still list them. Basanti
   (Kasni's colour) is a different saree and stays.
+- Discontinued (client, 23 Dec 2026): Gulistan (SN-025, Banarasi Premium silk) is removed from the catalogue with every photo, circle and reel named after it (`_tools/remove-gulistan-23dec.cjs`; its old folded-PDP alias now 404s). Do not re-run add-nov16.cjs / set-borders-nov16.cjs without taking it out first.
 - Renamed (client, 18 Dec 2026: names must be simple and in the site's style): Amavas → Koyal ("the cuckoo"), Zamurrad → Peepal ("the peepal leaf"),
   slug included (`_tools/rename-semi-silk-18dec.cjs`; the old addresses 301 to the new ones through `aliases`). Image and video file names keep
   the old slug. Older scripts in `_tools` that name these two (set-ai-models-26nov.cjs, add-semi-silk.cjs …) need 'koyal' / 'peepal' if re-run.
