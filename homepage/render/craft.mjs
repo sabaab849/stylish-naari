@@ -221,8 +221,9 @@ function renderKalamkari(data) {
    photograph on alternate sides so the page reads as a sequence of spreads. Facts as in the Kalamkari traditions, and
    a link to the category when it has sarees. A craft with no photograph yet shows a plain panel saying so. */
 function renderCrafts(data) {
-  return crafts.map((c, i) => {
-    const count = c.category ? productsIn(data, c.category).length : 0;
+  // Only crafts that have sarees: no "Coming soon" chapters (client, 23 Dec 2026: Chanderi is added back when its sarees arrive).
+  return crafts.filter((c) => c.category && productsIn(data, c.category).length).map((c, i) => {
+    const count = productsIn(data, c.category).length;
     const media = c.main
       ? `${kkFigure(c.main, 'kalamkari-open__main')}${c.inset ? kkFigure(c.inset, 'kalamkari-open__inset') : ''}`
       : `
@@ -282,7 +283,7 @@ ${markSection('handloom', data, handloomMedia)}
 
   return page({
     title: 'The art of the saree | Stylissh Naari',
-    description: 'The crafts behind Stylissh Naari sarees: Kalamkari painted and printed by hand, Banarasi silk and zari, Bandhani, block printing and Chanderi, weaving on the handloom, and what the Handloom Mark means.',
+    description: 'The crafts behind Stylissh Naari sarees: Kalamkari painted and printed by hand, Banarasi silk and zari, Bandhani and block printing, weaving on the handloom, and what the Handloom Mark means.',
     ogImage: '/assets/images/hero-tradition.jpg',
     preload: hero.preload,
     mainClass: 'craft-page',

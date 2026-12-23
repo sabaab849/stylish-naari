@@ -35,7 +35,9 @@ function tile(c) {
 
 export function renderCategories(data) {
   const cats = data.categories || [];
-  const crafts = cats.filter((c) => c.group === 'craft' && !c.parent);
+  // A craft with no sarees yet (Chanderi) is not shown: no "Coming soon" tiles (client, 23 Dec 2026). It comes back by itself
+  // once a saree carries its slug.
+  const crafts = cats.filter((c) => c.group === 'craft' && !c.parent && productsIn(data, c.slug).length);
   // Under the tiles: the certified categories only. Subcategories (Banarasi: Premium silk, Premium semi-silk) are not
   // listed on the homepage (client, Nov 2026); they stay as tabs on the Banarasi page and in the header menu.
   // The "more" categories (Designer fusion, Blouses, Jewellery, Others) keep their pages but are not listed here.

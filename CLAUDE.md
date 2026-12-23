@@ -284,7 +284,10 @@ no SN (first shoot, AI model sarees) have no subcategory until the client says. 
 (`banaras-ki-bunkari` …) redirect via `categories[].formerly` / `categoryRedirects` (serve.mjs 301, build.mjs forwarding
 page). Shown in: homepage tiles (`render/categories.mjs`, top-level crafts only; the Banarasi subcategories are not listed on the homepage: client, Nov 2026), the header
 mega menu "By category" (`partials/header.html`, hand-written: keep it in step), category pages with an "All Banarasi ·
-Premium silk · Premium semi-silk" tab row. Ikat sarees (Rangoli, Saanjh, Sindoor) and a few others have no category yet.
+Premium silk · Premium semi-silk" tab row. **No "Coming soon"** (client, 23 Dec 2026): a craft with no listed sarees (Chanderi
+for now) is left out of the homepage tiles and the craft page chapters automatically (`categories.mjs`, `craft.mjs`), and its
+header menu line is removed by hand; when its sarees arrive, the tile and chapter come back by themselves, and the menu line
+(`<li><a href="/categories/chanderi" …>Chanderi</a></li>` under "By category") must be added back. Ikat sarees (Rangoli, Saanjh, Sindoor) and a few others have no category yet.
 Kalamkari model sarees Veena, Darbar, Chitra, Gajraj, Bansuri: `_tools/convert-kalamkari.ps1` + `add-kalamkari.cjs`.
 Bandhani (not "Bandhej": client, 17 Nov 2026; `/categories/bandhej` redirects) model sarees Chunari, Sakhi, Jamuni, Bindiya,
 Gulabo, Lavanya: `_tools/convert-bandhani.ps1` + `add-bandhani.cjs`; Anaar is Bandhani too.
